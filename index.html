@@ -47,14 +47,16 @@ p{margin:0}
 .links a:hover{color:var(--brassdk)}
 /* hero */
 .hero{position:relative;background:var(--bg);color:var(--ink)}
-.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(32px,5vw,72px);align-items:center;padding:clamp(48px,7vw,104px) max(5vw,16px) clamp(56px,7vw,104px)}
-.hero h1{font-size:clamp(32px,4.2vw,54px);line-height:1.12;max-width:15ch}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr);padding:clamp(48px,7vw,96px) max(5vw,16px) clamp(40px,5vw,72px)}
+.hero h1{font-size:clamp(32px,4.4vw,58px);line-height:1.12;max-width:22ch}
 .hero h1 span{display:block}
-.hero p.sub{color:var(--soft);font-size:17px;max-width:44ch;margin-top:24px}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:end}
+.hside{padding-bottom:6px}
+.hero p.sub{color:var(--soft);font-size:17px;max-width:44ch}
 .ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
-.frame{background:var(--blush);padding:clamp(10px,1.4vw,16px);position:relative}
-.frame img{width:100%;aspect-ratio:4/3.4;object-fit:cover;object-position:60% 55%}
-.frame:after{content:"";position:absolute;inset:clamp(10px,1.4vw,16px);border:1px solid rgba(252,251,248,.55);pointer-events:none}
+.pano{margin:0;position:relative}
+.pano img{width:100%;height:clamp(280px,42vw,600px);object-fit:cover;object-position:50% 55%}
+.pano2 img{height:clamp(220px,30vw,440px);object-position:50% 50%}
 .emblem{display:flex;align-items:center;gap:18px;margin-bottom:34px}
 .emblem svg{width:74px;height:74px;flex:none;overflow:visible}
 .hero .ewm{max-width:none;margin:0;font:400 24px/1 Cinzel,serif;letter-spacing:.14em}
@@ -120,7 +122,7 @@ p{margin:0}
 .ways a:hover{color:var(--brassdk)}
 footer{background:var(--bg);color:var(--muted);font-size:13px;padding:24px max(5vw,16px);border-top:1px solid var(--line)}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-@media(max-width:960px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}.hero .wrap{grid-template-columns:minmax(0,1fr)}.emblem svg{width:60px;height:60px}}
+@media(max-width:960px){.hgrid{grid-template-columns:minmax(0,1fr);gap:24px}.svc{grid-template-columns:repeat(2,minmax(0,1fr))}.hero .wrap{grid-template-columns:minmax(0,1fr)}.emblem svg{width:60px;height:60px}}
 @media(max-width:760px){.links{display:none}.promise .wrap,.owners,.proof,.founder .wrap,.areas,.contact .wrap{grid-template-columns:minmax(0,1fr)}.route{grid-template-columns:minmax(0,1fr);gap:22px}.route:before{left:23px;right:auto;top:10px;bottom:10px;width:1px;height:auto}.stop{display:grid;grid-template-columns:48px minmax(0,1fr);gap:16px;text-align:left;padding:0}.dot{margin:0}}
 @media(max-width:560px){.svc{grid-template-columns:minmax(0,1fr)}.hero p.sub{font-size:16px}}
 @media(prefers-reduced-motion:reduce){.needle{animation:none}html{scroll-behavior:auto}}
@@ -136,15 +138,16 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 <header class="hero" id="top">
 <div class="wrap">
-<div>
+<div class="hgrid"><div>
 <div class="emblem"><svg id="compass" viewBox="0 0 400 400" role="img" aria-label="Îlot Privé compass emblem"></svg><div><p class="ewm foil">ÎLOT PRIVÉ</p><p class="emu">MAURITIUS</p></div></div>
 <h1>Your home in Mauritius, <span class="foil">looked after while you are away.</span></h1>
+</div><div class="hside">
 <p class="sub">One person on the island who works only for you, and shows you every visit in writing.</p>
 <div class="ctas"><a class="btn gold" href="https://wa.me/23058112237">Write on WhatsApp</a><a class="btn line" href="#services">Discover the services</a></div>
 </div>
-<div class="frame"><picture><source media="(max-width:700px)" srcset="hero-sm.jpg"><img src="hero.jpg" alt="A villa terrace at dusk above a lagoon, with lanterns and an infinity pool" width="2000" height="1125"></picture></div>
 </div>
 </header>
+<figure class="pano"><img src="https://images.unsplash.com/photo-1718626813092-d07e73f66c2c?auto=format&fit=crop&q=80&w=2400" srcset="https://images.unsplash.com/photo-1718626813092-d07e73f66c2c?auto=format&fit=crop&q=80&w=800 800w, https://images.unsplash.com/photo-1718626813092-d07e73f66c2c?auto=format&fit=crop&q=80&w=1400 1400w, https://images.unsplash.com/photo-1718626813092-d07e73f66c2c?auto=format&fit=crop&q=80&w=2400 2400w" sizes="100vw" alt="Blue Bay, Mauritius: a calm lagoon in soft light, with a boat in the distance" width="2400" height="1600"></figure>
 
 <section class="band promise" aria-label="Our promise">
 <div class="wrap">
@@ -208,6 +211,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 </div>
 </section>
 
+<figure class="pano pano2"><img src="https://images.unsplash.com/photo-1718626813169-37e033e0d824?auto=format&fit=crop&q=80&w=2400" srcset="https://images.unsplash.com/photo-1718626813169-37e033e0d824?auto=format&fit=crop&q=80&w=800 800w, https://images.unsplash.com/photo-1718626813169-37e033e0d824?auto=format&fit=crop&q=80&w=1400 1400w, https://images.unsplash.com/photo-1718626813169-37e033e0d824?auto=format&fit=crop&q=80&w=2400 2400w" sizes="100vw" loading="lazy" alt="Blue Bay, Mauritius: the lagoon and trees at the end of the day" width="2400" height="1600"></figure>
 <section class="band founder">
 <div class="wrap">
 <blockquote>You should never have to take anyone’s word for it. That is why every visit is written down.</blockquote>
