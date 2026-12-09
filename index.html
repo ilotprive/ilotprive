@@ -4,95 +4,82 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Îlot Privé Mauritius</title>
+<meta name="claude:search" content="Website of Îlot Privé, an independent local representative for absent home owners in Mauritius. A one-page site describing four services, a visit routine, standards, the founder and contact details. White and linen grounds, blush greige bands, gold-foil Cinzel lettering and a brass compass emblem.">
 <link rel="icon" href="favicon.ico" sizes="any">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%2326221B'/%3E%3Ccircle cx='50' cy='50' r='38' fill='none' stroke='%23B08D4F' stroke-width='4'/%3E%3Cpath d='M44 50h12L50 16z' fill='%23C9A86A'/%3E%3Cpath d='M44 50h12L50 84zM50 44v12L16 50zM50 44v12l34-6z' fill='none' stroke='%23B08D4F' stroke-width='2.5' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%23FCFBF8'/%3E%3Ccircle cx='50' cy='50' r='38' fill='none' stroke='%23B08D4F' stroke-width='4'/%3E%3Cpath d='M44 50h12L50 16z' fill='%23C9A86A'/%3E%3Cpath d='M44 50h12L50 84zM50 44v12L16 50zM50 44v12l34-6z' fill='none' stroke='%23B08D4F' stroke-width='2.5' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="description" content="Îlot Privé: your home in Mauritius, looked after while you are away. One person on the island who works only for the owner and reports every visit in writing.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;1,400&family=Poppins:wght@300;400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=Poppins:wght@300;400;500&display=swap">
 <style>
-/* VOICE  occasion, hushed luxury: calm, discreet, warm, precise
-   IDEA   the dated visit report and the brass compass of a trusted keeper on the island
-   PICTURE a Mauritian villa at dusk under the southern mountains, lagoon below, one lit window, with the sample report card resting on the scene
-   COLOUR charcoal night #26221B dominant in the hero and closing band, ivory #F3EEE3 ground, cream #EDE6D4 support, brass #B08D4F accent
-   TYPE   Lora for display, Poppins light for text (the brand's own pair)
-   LAYOUT hero = full-bleed scene with title in its quiet left corner; then promise strip, services in four columns, the visit as a route, standards beside the report, owners, founder, areas, contact; phone stacks title, scene, buttons */
-:root{color-scheme:light dark;--bg:light-dark(#F3EEE3,#1B1813);--panel:light-dark(#EDE6D4,#26221B);--ink:light-dark(#26221B,#F3EEE3);--soft:light-dark(#5A5244,#CFC5B0);--line:light-dark(#D5CAAE,#3D372D);--brass:#B08D4F;--brassdk:light-dark(#7A5C25,#C9A86A);--night:#26221B;--ivory:#F3EEE3}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+/* White charter, Dec 2026: porcelain grounds, linen panels, sable hairlines, charcoal type, brass and gold-foil accents, blush greige bands from the business card. Cinzel display, Poppins text. */
+:root{color-scheme:light;--bg:#FCFBF8;--panel:#F5F2EC;--line:#E6DFD2;--ink:#26221B;--soft:#5F574B;--muted:#6E665A;--brass:#B08D4F;--brassdk:#8A6A35;--blush:#D8CEC6;--night:#26221B;--ivory:#FCFBF8;
+--foil:linear-gradient(118deg,#8C6A2F,#B8924A 18%,#D9BE7E 34%,#E8D49E 40%,#C39C52 52%,#A47F3D 64%,#CFB06E 80%,#8C6A2F)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{margin:0;background:var(--bg);color:var(--ink);font:300 16px/1.65 Poppins,Arial,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 16px/1.7 Poppins,Arial,sans-serif;overflow-x:clip}
 img{max-width:100%;height:auto;display:block}
 a{color:inherit}
-h1,h2,h3{font-family:Lora,Georgia,serif;font-weight:400;letter-spacing:-.01em;margin:0;text-wrap:balance}
-h2{font-size:clamp(30px,4vw,46px);line-height:1.12}
-h3{font-size:22px;line-height:1.25}
+h1,h2,h3{font-family:Cinzel,'Times New Roman',serif;font-weight:400;letter-spacing:.02em;margin:0;text-wrap:balance;color:var(--ink)}
+h2{font-size:clamp(26px,3.3vw,40px);line-height:1.2}
+h3{font-size:19px;line-height:1.3;letter-spacing:.04em}
 p{margin:0}
-.wrap{max-width:1240px;margin:0 auto}
+.foil{background:var(--foil);-webkit-background-clip:text;background-clip:text;color:transparent}
+.kick{display:block;font:500 11px/1 Poppins,Arial,sans-serif;letter-spacing:.32em;text-transform:uppercase;color:var(--brassdk);margin-bottom:18px}
+.wrap{max-width:1200px;margin:0 auto}
 .band{padding-block:clamp(56px,8vw,112px);padding-inline:max(5vw,16px)}
-.lede{font-size:18px;color:var(--soft);max-width:60ch;margin-top:18px}
-.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 24px;border-radius:2px;font:500 15px Poppins,Arial,sans-serif;text-decoration:none;transition:background .25s,color .25s,border-color .25s}
-.btn.gold{background:var(--brass);color:#1B1813}
-.btn.gold:hover{background:#C9A86A}
-.btn.line{border:1px solid rgba(243,238,227,.45);color:var(--ivory)}
-.btn.line:hover{border-color:var(--brass);color:#E6D3AC}
+.lede{font-size:17px;color:var(--soft);max-width:60ch;margin-top:18px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 26px;border-radius:2px;font:500 13px Poppins,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;transition:background .25s,color .25s,border-color .25s}
+.btn.gold{background:var(--ink);color:var(--ivory)}
+.btn.gold:hover{background:var(--brassdk)}
+.btn.line{border:1px solid var(--brass);color:var(--ink)}
+.btn.line:hover{background:var(--panel)}
 .btn:focus-visible,.nav a:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
 /* nav */
-.nav{position:sticky;top:0;z-index:20;background:rgba(38,34,27,.94);backdrop-filter:blur(8px);color:var(--ivory);padding:12px max(5vw,16px)}
+.nav{position:sticky;top:0;z-index:20;background:rgba(252,251,248,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:12px max(5vw,16px)}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .logo{display:flex;align-items:center;gap:12px;text-decoration:none}
 .logo svg{width:38px;height:38px;flex:none}
-.logo b{font:400 22px/1 Lora,Georgia,serif;display:block}
-.logo small{display:block;font-size:10px;letter-spacing:.35em;color:var(--brass);margin-top:4px}
-.links{display:flex;gap:26px;flex-wrap:wrap;font-size:14px}
-.links a{text-decoration:none;color:#DCD3C1}
-.links a:hover{color:#E6D3AC}
+.logo b{font:400 20px/1 Cinzel,serif;letter-spacing:.12em;display:block;background:var(--foil);-webkit-background-clip:text;background-clip:text;color:transparent}
+.logo small{display:block;font:500 9px Poppins,Arial,sans-serif;letter-spacing:.42em;color:var(--ink);margin-top:5px}
+.links{display:flex;gap:28px;flex-wrap:wrap;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+.links a{text-decoration:none;color:var(--soft)}
+.links a:hover{color:var(--brassdk)}
 /* hero */
-.hero{position:relative;background:var(--night);color:var(--ivory);overflow:hidden}
-.scene{position:absolute;inset:0;width:100%;height:100%}
-.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr);max-width:1240px;gap:40px;min-height:min(92svh,860px);align-items:center;padding:clamp(72px,10vw,140px) max(5vw,16px) clamp(56px,7vw,96px)}
-.hero h1{font-size:clamp(40px,5.6vw,72px);line-height:1.04;max-width:12ch;text-shadow:0 2px 24px rgba(0,0,0,.35)}
-.hero h1 span{display:block;color:#E6D3AC;font-style:italic}
-.hero p{color:#DCD3C1;font-size:18px;max-width:46ch;margin-top:22px}
+.hero{position:relative;background:var(--bg);color:var(--ink)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(32px,5vw,72px);align-items:center;padding:clamp(48px,7vw,104px) max(5vw,16px) clamp(56px,7vw,104px)}
+.hero h1{font-size:clamp(32px,4.2vw,54px);line-height:1.12;max-width:15ch}
+.hero h1 span{display:block}
+.hero p.sub{color:var(--soft);font-size:17px;max-width:44ch;margin-top:24px}
 .ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
-.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 55%}
-.veil{position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,17,13,.9) 0%,rgba(20,17,13,.72) 38%,rgba(20,17,13,.15) 70%,rgba(20,17,13,0) 100%),linear-gradient(0deg,rgba(20,17,13,.55),rgba(20,17,13,0) 35%)}
-.emblem{display:flex;align-items:center;gap:16px;margin-bottom:28px}
-.emblem svg{width:84px;height:84px;flex:none;overflow:visible}
-.hero .ewm{max-width:none;margin:0;font:400 26px/1 Lora,Georgia,serif;color:var(--ivory)}
-.hero .emu{max-width:none;margin:8px 0 0;font-size:11px;letter-spacing:.55em;color:#C9A86A}
+.frame{background:var(--blush);padding:clamp(10px,1.4vw,16px);position:relative}
+.frame img{width:100%;aspect-ratio:4/3.4;object-fit:cover;object-position:60% 55%}
+.frame:after{content:"";position:absolute;inset:clamp(10px,1.4vw,16px);border:1px solid rgba(252,251,248,.55);pointer-events:none}
+.emblem{display:flex;align-items:center;gap:18px;margin-bottom:34px}
+.emblem svg{width:74px;height:74px;flex:none;overflow:visible}
+.hero .ewm{max-width:none;margin:0;font:400 24px/1 Cinzel,serif;letter-spacing:.14em}
+.hero .emu{max-width:none;margin:9px 0 0;font:500 10px Poppins,Arial,sans-serif;letter-spacing:.5em;color:var(--ink)}
 .needle{transform-origin:200px 200px;animation:settle 2.4s cubic-bezier(.2,.8,.2,1) .2s both}
 @keyframes settle{0%{transform:rotate(-28deg)}60%{transform:rotate(6deg)}100%{transform:rotate(0)}}
-.report{justify-self:end;align-self:end;width:min(380px,100%);background:#F8F4EB;color:#26221B;padding:22px 24px;box-shadow:0 30px 60px -20px rgba(0,0,0,.6);border-top:3px solid var(--brass);animation:rise 1.2s .3s both}
-.report .tag{margin:0 0 12px;padding:6px 10px;background:#EDE6D4;color:#7A5C25;font:500 12px/1.4 Poppins,Arial,sans-serif;display:inline-block}
-.report .top{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
-.report .top b{font:400 20px Lora,Georgia,serif}
-.report .top span{font-size:12px;color:#7A5C25;white-space:nowrap}
-.report ul{list-style:none;padding:0;margin:14px 0 0}
-.report li{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-top:1px solid #E4DAC4;font-size:14px}
-.report li em{font-style:normal;color:#2F6B4F;white-space:nowrap}
-.report li em.watch{color:#9A5A1F}
-.report .note{font-size:12px;color:#6B6252;margin-top:12px}
-@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
 /* promise */
 .promise{background:var(--panel)}
 .promise .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
-.promise div{border-left:1px solid var(--brass);padding-left:22px}
-.promise b{display:block;font:400 22px/1.3 Lora,Georgia,serif}
-.promise p{color:var(--soft);margin-top:6px;font-size:15px}
+.promise .wrap>div{border-left:1px solid var(--brass);padding-left:22px}
+.promise b{display:block;font:400 18px/1.35 Cinzel,serif;letter-spacing:.04em}
+.promise p{color:var(--soft);margin-top:8px;font-size:15px}
 /* services */
-.svc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:48px}
+.svc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:52px}
 .svc article{border-top:1px solid var(--line);padding-top:26px}
-.svc svg{width:46px;height:46px;margin-bottom:18px}
-.svc h3 + p.when{font-size:13px;color:var(--brassdk);margin-top:4px;font-weight:400}
+.svc svg{width:44px;height:44px;margin-bottom:18px}
+.svc h3 + p.when{font:500 11px/1.5 Poppins,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--brassdk);margin-top:8px}
 .svc p.what{color:var(--soft);margin-top:12px;font-size:15px}
 /* route */
 .routeband{background:var(--panel)}
 .route{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin-top:52px;position:relative}
-.route:before{content:"";position:absolute;left:10%;right:10%;top:23px;height:2px;background:var(--brass)}
+.route:before{content:"";position:absolute;left:10%;right:10%;top:23px;height:1px;background:var(--brass)}
 .stop{position:relative;text-align:center;padding:0 10px}
-.dot{width:48px;height:48px;border-radius:50%;margin:0 auto 18px;background:var(--bg);border:2px solid var(--brass);display:grid;place-items:center;font:500 13px Poppins,Arial,sans-serif;color:var(--brassdk);position:relative}
-.stop time{display:block;font:400 20px Lora,Georgia,serif}
+.dot{width:48px;height:48px;border-radius:50%;margin:0 auto 18px;background:var(--bg);border:1px solid var(--brass);display:grid;place-items:center;font:400 16px Cinzel,serif;color:var(--brassdk);position:relative}
+.stop time{display:block;font:400 17px Cinzel,serif;letter-spacing:.05em}
 .stop p{color:var(--soft);font-size:14px;margin-top:6px}
 /* proof */
 .proof{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:clamp(32px,6vw,90px);align-items:center}
@@ -101,63 +88,61 @@ p{margin:0}
 .rules svg{width:28px;height:28px;margin-top:2px}
 .rules b{font-weight:500;display:block}
 .rules span{color:var(--soft);font-size:15px}
-.sheet{background:#FBF8F1;padding:14px;border:1px solid var(--line);box-shadow:0 24px 50px -24px rgba(38,34,27,.45);transform:rotate(1.2deg)}
-.cap{font-size:13px;color:var(--soft);margin-top:14px;text-align:center}
+.sheet{background:#fff;padding:14px;border:1px solid var(--line);box-shadow:0 24px 50px -28px rgba(38,34,27,.35)}
+.cap{font-size:13px;color:var(--muted);margin-top:14px;text-align:center}
 /* owners */
 .owners{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:44px}
-.owners article{background:var(--bg);padding:30px;border-top:2px solid var(--brass)}
-.owners p{color:var(--soft);margin-top:10px;font-size:15px}
+.owners article{background:var(--bg);padding:30px;border-top:1px solid var(--brass)}
+.owners p{color:var(--soft);margin-top:12px;font-size:15px}
 /* founder */
-.founder{background:var(--night);color:var(--ivory)}
+.founder{background:var(--blush);color:var(--ink)}
 .founder .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,6vw,90px);align-items:center}
-.founder blockquote{margin:0;font:italic 400 clamp(26px,3.2vw,38px)/1.3 Lora,Georgia,serif;color:#E6D3AC}
-.founder p{color:#DCD3C1;margin-top:16px}
-.founder .sig{margin-top:26px;font-size:14px;color:#B8AE9A}
+.founder blockquote{margin:0;font:400 clamp(22px,2.6vw,32px)/1.4 Cinzel,serif;letter-spacing:.02em;color:var(--ink)}
+.founder blockquote:before{content:"“";display:block;font-size:64px;line-height:.6;margin-bottom:10px;background:var(--foil);-webkit-background-clip:text;background-clip:text;color:transparent}
+.founder p{color:#3E372D;margin-top:16px}
+.founder .sig{margin-top:26px;font:500 11px Poppins,Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#5F564C}
 /* areas */
 .areas{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,90px);align-items:center}
-.map{position:relative;aspect-ratio:1/1;max-width:440px;justify-self:center;width:100%}
+.map{position:relative;aspect-ratio:1/1;max-width:420px;justify-self:center;width:100%}
 .map svg{width:100%;height:100%}
 .alist{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:18px}
 .alist li{border-top:1px solid var(--line);padding-top:16px}
-.alist b{font:400 20px Lora,Georgia,serif;display:block}
+.alist b{font:400 17px Cinzel,serif;letter-spacing:.05em;display:block}
 .alist span{color:var(--soft);font-size:15px}
 /* contact */
-.contact{background:var(--night);color:var(--ivory);text-align:left}
+.contact{background:var(--panel);color:var(--ink);border-top:1px solid var(--line)}
 .contact .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:end}
-.contact h2{color:var(--ivory)}
-.contact p{color:#DCD3C1;margin-top:16px;max-width:52ch}
+.contact p{color:var(--soft);margin-top:16px;max-width:52ch}
 .ways{display:grid;gap:14px}
-.ways div{border-top:1px solid #4A4337;padding-top:14px}
-.ways small{display:block;font-size:12px;color:var(--brass)}
-.ways a{font:400 22px Lora,Georgia,serif;text-decoration:none;overflow-wrap:anywhere}
-.ways a:hover{color:#E6D3AC}
-footer{background:#1B1813;color:#9E957F;font-size:13px;padding:24px max(5vw,16px)}
+.ways div{border-top:1px solid var(--line);padding-top:14px}
+.ways small{display:block;font:500 11px Poppins,Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--brassdk)}
+.ways a{font:400 20px Cinzel,serif;letter-spacing:.03em;text-decoration:none;overflow-wrap:anywhere}
+.ways a:hover{color:var(--brassdk)}
+footer{background:var(--bg);color:var(--muted);font-size:13px;padding:24px max(5vw,16px);border-top:1px solid var(--line)}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-@media(max-width:960px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}.hero .wrap{grid-template-columns:minmax(0,1fr);min-height:auto}.veil{background:linear-gradient(0deg,rgba(20,17,13,.92) 0%,rgba(20,17,13,.75) 45%,rgba(20,17,13,.3) 100%)}.bg{object-position:38% 50%}.emblem svg{width:64px;height:64px}}
-@media(max-width:760px){.links{display:none}.promise .wrap,.owners,.proof,.founder .wrap,.areas,.contact .wrap{grid-template-columns:minmax(0,1fr)}.route{grid-template-columns:minmax(0,1fr);gap:22px}.route:before{left:23px;right:auto;top:10px;bottom:10px;width:2px;height:auto}.stop{display:grid;grid-template-columns:48px minmax(0,1fr);gap:16px;text-align:left;padding:0}.dot{margin:0}.sheet{transform:none}}
-@media(max-width:560px){.svc{grid-template-columns:minmax(0,1fr)}.hero p{font-size:16px}}
-@media(prefers-reduced-motion:reduce){.needle{animation:none}.report{animation:none}html{scroll-behavior:auto}.win{animation:none!important}}
-.win{animation:glow 5s ease-in-out infinite alternate}
-@keyframes glow{from{opacity:.75}to{opacity:1}}
+@media(max-width:960px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}.hero .wrap{grid-template-columns:minmax(0,1fr)}.emblem svg{width:60px;height:60px}}
+@media(max-width:760px){.links{display:none}.promise .wrap,.owners,.proof,.founder .wrap,.areas,.contact .wrap{grid-template-columns:minmax(0,1fr)}.route{grid-template-columns:minmax(0,1fr);gap:22px}.route:before{left:23px;right:auto;top:10px;bottom:10px;width:1px;height:auto}.stop{display:grid;grid-template-columns:48px minmax(0,1fr);gap:16px;text-align:left;padding:0}.dot{margin:0}}
+@media(max-width:560px){.svc{grid-template-columns:minmax(0,1fr)}.hero p.sub{font-size:16px}}
+@media(prefers-reduced-motion:reduce){.needle{animation:none}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <nav class="nav" aria-label="Main">
 <div class="wrap">
-<a class="logo" href="#top"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" fill="none" stroke="#B08D4F" stroke-width="2"/><circle cx="50" cy="50" r="40" fill="none" stroke="#B08D4F" stroke-width=".8"/><path d="M45.5 50 L54.5 50 L50 12 Z" fill="#B08D4F"/><path d="M45.5 50 L54.5 50 L50 88 Z M50 45.5 L50 54.5 L12 50 Z M50 45.5 L50 54.5 L88 50 Z" fill="none" stroke="#B08D4F" stroke-width="1.4" stroke-linejoin="round"/></svg><span><b>Îlot Privé</b><small>MAURITIUS</small></span></a>
+<a class="logo" href="#top"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" fill="none" stroke="#B08D4F" stroke-width="2"/><circle cx="50" cy="50" r="40" fill="none" stroke="#B08D4F" stroke-width=".8"/><path d="M45.5 50 L54.5 50 L50 12 Z" fill="#B08D4F"/><path d="M45.5 50 L54.5 50 L50 88 Z M50 45.5 L50 54.5 L12 50 Z M50 45.5 L50 54.5 L88 50 Z" fill="none" stroke="#B08D4F" stroke-width="1.4" stroke-linejoin="round"/></svg><span><b>ÎLOT PRIVÉ</b><small>MAURITIUS</small></span></a>
 <div class="links"><a href="#services">Services</a><a href="#visit">A visit</a><a href="#standards">Our standards</a><a href="#areas">Where we work</a><a href="#contact">Contact</a></div>
 </div>
 </nav>
 
 <header class="hero" id="top">
-<picture><source media="(max-width:700px)" srcset="hero-sm.jpg"><img class="bg" src="hero.jpg" alt="A villa terrace at dusk above a lagoon, with lanterns and an infinity pool" width="2000" height="1125"></picture><div class="veil"></div>
 <div class="wrap">
 <div>
-<div class="emblem"><svg id="compass" viewBox="0 0 400 400" role="img" aria-label="Îlot Privé compass emblem"></svg><div><p class="ewm">Îlot Privé</p><p class="emu">MAURITIUS</p></div></div>
-<h1>Your home in Mauritius, <span>looked after while you are away.</span></h1>
-<p>One person on the island who works only for you, and shows you every visit in writing.</p>
+<div class="emblem"><svg id="compass" viewBox="0 0 400 400" role="img" aria-label="Îlot Privé compass emblem"></svg><div><p class="ewm foil">ÎLOT PRIVÉ</p><p class="emu">MAURITIUS</p></div></div>
+<h1>Your home in Mauritius, <span class="foil">looked after while you are away.</span></h1>
+<p class="sub">One person on the island who works only for you, and shows you every visit in writing.</p>
 <div class="ctas"><a class="btn gold" href="https://wa.me/23058112237">Write on WhatsApp</a><a class="btn line" href="#services">Discover the services</a></div>
 </div>
+<div class="frame"><picture><source media="(max-width:700px)" srcset="hero-sm.jpg"><img src="hero.jpg" alt="A villa terrace at dusk above a lagoon, with lanterns and an infinity pool" width="2000" height="1125"></picture></div>
 </div>
 </header>
 
@@ -171,7 +156,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 <section class="band" id="services">
 <div class="wrap">
-<h2>Four services, one person you can trust.</h2>
+<span class="kick">The services</span><h2>Four services, one person you can trust.</h2>
 <p class="lede">Each plan is written for one home and one owner, after a short conversation, and confirmed in writing before anything starts.</p>
 <div class="svc">
 <article><svg viewBox="0 0 48 48" fill="none" stroke="#B08D4F" stroke-width="1.6" aria-hidden="true"><path d="M6 30h36M12 30l6-12h14l6 12"/><path d="M24 6v8M20 10l4-4 4 4"/><path d="M8 38h32"/></svg><h3>Landing</h3><p class="when">Arrival and the first 30 days</p><p class="what">The home ready the day before, a welcome at the airport, water, power and internet started with your authorisation, and a written handover on day 30.</p></article>
@@ -184,7 +169,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 <section class="band routeband" id="visit">
 <div class="wrap">
-<h2>What happens on a visit.</h2>
+<span class="kick">A visit</span><h2>What happens on a visit.</h2>
 <p class="lede">Nothing is left to memory. Every step is recorded, so you can see your home as if you were there.</p>
 <div class="route">
 <div class="stop"><span class="dot">1</span><div><time>Key out</time><p>Signed in the register, with the time and the purpose.</p></div></div>
@@ -199,7 +184,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <section class="band" id="standards">
 <div class="wrap proof">
 <div>
-<h2>Standards you can check, not promises.</h2>
+<span class="kick">Our standards</span><h2>Standards you can check, not promises.</h2>
 <ul class="rules">
 <li><svg viewBox="0 0 28 28" fill="none" stroke="#B08D4F" stroke-width="1.6" aria-hidden="true"><circle cx="10" cy="14" r="6"/><path d="M16 14h10M22 14v5M26 14v3"/></svg><div><b>Keys under a signed register</b><span>Coded tags without your address, a locked safe, and your written authorisation for each access.</span></div></li>
 <li><svg viewBox="0 0 28 28" fill="none" stroke="#B08D4F" stroke-width="1.6" aria-hidden="true"><path d="M5 22V9l9-5 9 5v13"/><path d="M10 14h8M10 18h8"/></svg><div><b>Suppliers checked in five ways</b><span>Registration, two references, a written quote, insurance where relevant, and a trial job.</span></div></li>
@@ -214,7 +199,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 <section class="band routeband">
 <div class="wrap">
-<h2>For owners who cannot always be here.</h2>
+<span class="kick">For whom</span><h2>For owners who cannot always be here.</h2>
 <div class="owners">
 <article><h3>You have just bought</h3><p>You fly home after the signing. The house is looked after from the first week, and you see it after every visit.</p></article>
 <article><h3>Your family is arriving</h3><p>The home is ready when you land, someone meets you at the airport, and the first month runs smoothly.</p></article>
@@ -225,7 +210,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 <section class="band founder">
 <div class="wrap">
-<blockquote>“You should never have to take anyone’s word for it. That is why every visit is written down.”</blockquote>
+<blockquote>You should never have to take anyone’s word for it. That is why every visit is written down.</blockquote>
 <div>
 <p>Îlot Privé was founded by Laura Laviolette. Years of welcoming international travellers, then of running precise processes for an international company, shaped one conviction: an absent owner needs proof, not reassurance.</p>
 <p>We take a small number of homes at a time, and each one is looked after personally by the founder. We speak English, French and Mauritian Creole.</p>
@@ -237,7 +222,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <section class="band" id="areas">
 <div class="wrap areas">
 <div>
-<h2>We work all across the island.</h2>
+<span class="kick">Where we work</span><h2>We work all across the island.</h2>
 <ul class="alist">
 <li><b>All across the island</b><span>From the north to the south coast, wherever your home is in Mauritius.</span></li>
 <li><b>Every arrival</b><span>An airport welcome, whatever the address of your home.</span></li>
@@ -251,7 +236,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <section class="band contact" id="contact">
 <div class="wrap">
 <div>
-<h2>Let us talk about your home.</h2>
+<span class="kick">Contact</span><h2>Let us talk about your home.</h2>
 <p>Tell us where the house is and how often you are away. We reply with a plan written for that one home.</p>
 <div class="ctas"><a class="btn gold" href="https://wa.me/23058112237">Write on WhatsApp</a></div>
 </div>
@@ -268,19 +253,19 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 {
 const c=document.getElementById('compass');
 const ticks=Array.from({length:72},(_,k)=>{const a=k*5*Math.PI/180,l=k%6===0?14:6,r1=176,r2=r1-l;return `<line x1="${(200+r1*Math.sin(a)).toFixed(1)}" y1="${(200-r1*Math.cos(a)).toFixed(1)}" x2="${(200+r2*Math.sin(a)).toFixed(1)}" y2="${(200-r2*Math.cos(a)).toFixed(1)}" stroke="#B08D4F" stroke-width="${k%6===0?1.4:.7}"/>`}).join('');
-const card=[['N',200,50],['E',352,206],['S',200,362],['W',48,206]].map(([t,x,y])=>`<text x="${x}" y="${y}" text-anchor="middle" font-family="Lora,Georgia,serif" font-size="18" fill="${t==='N'?'#E6D3AC':'#B08D4F'}">${t}</text>`).join('');
-c.innerHTML=`<defs><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E6D3AC"/><stop offset="1" stop-color="#B08D4F"/></linearGradient></defs>
+const card=[['N',200,50],['E',352,206],['S',200,362],['W',48,206]].map(([t,x,y])=>`<text x="${x}" y="${y}" text-anchor="middle" font-family="Cinzel,serif" font-size="18" fill="${t==='N'?'#8A6A35':'#B08D4F'}">${t}</text>`).join('');
+c.innerHTML=`<defs><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E2C88C"/><stop offset=".5" stop-color="#B8924A"/><stop offset="1" stop-color="#8C6A2F"/></linearGradient></defs>
 <circle cx="200" cy="200" r="190" fill="none" stroke="#B08D4F" stroke-width="2"/>
 <circle cx="200" cy="200" r="178" fill="none" stroke="#B08D4F" stroke-width=".8"/>${ticks}${card}
 <circle cx="200" cy="200" r="120" fill="none" stroke="#B08D4F" stroke-width=".6" opacity=".6"/>
 <g class="needle"><g stroke="#B08D4F" stroke-width="1" fill="none" opacity=".7"><path d="M200 200 L214 186 L272 128 L186 186Z"/><path d="M200 200 L214 214 L272 272 L214 186Z"/><path d="M200 200 L186 214 L128 272 L214 214Z"/><path d="M200 200 L186 186 L128 128 L186 214Z"/></g>
 <path d="M188 200 L212 200 L200 70Z" fill="url(#gold)"/>
 <g fill="none" stroke="#B08D4F" stroke-width="1.6" stroke-linejoin="round"><path d="M188 200 L212 200 L200 330Z"/><path d="M200 188 L200 212 L70 200Z"/><path d="M200 188 L200 212 L330 200Z"/></g>
-<circle cx="200" cy="200" r="7" fill="#26221B" stroke="#E6D3AC" stroke-width="1.6"/></g>`;
+<circle cx="200" cy="200" r="7" fill="#FCFBF8" stroke="#B08D4F" stroke-width="1.6"/></g>`;
 const m=document.getElementById('map');
-m.innerHTML=`<path d="M150 40 L210 30 L270 70 L310 130 L330 200 L320 270 L290 330 L230 370 L170 360 L120 320 L90 250 L80 180 L100 110Z" fill="var(--brass)" fill-opacity=".2" stroke="var(--brass)" stroke-width="1.5"/>
+m.innerHTML=`<path d="M150 40 L210 30 L270 70 L310 130 L330 200 L320 270 L290 330 L230 370 L170 360 L120 320 L90 250 L80 180 L100 110Z" fill="var(--brass)" fill-opacity=".14" stroke="var(--brass)" stroke-width="1.5"/>
 ${[[200,70,'North'],[105,220,'West'],[300,200,'East'],[215,330,'South'],[205,200,'Centre']].map(([x,y,t])=>`<circle cx="${x}" cy="${y}" r="6" fill="var(--brass)"/><text x="${x}" y="${y+26}" text-anchor="middle" font-family="Poppins,Arial" font-size="14" fill="var(--ink)" paint-order="stroke" stroke="var(--bg)" stroke-width="4">${t}</text>`).join('')}
-<text x="200" y="395" text-anchor="middle" font-family="Lora,Georgia" font-style="italic" font-size="14" fill="var(--soft)">Mauritius, simplified outline</text>`;
+<text x="200" y="395" text-anchor="middle" font-family="Poppins,Arial" font-size="14" fill="var(--soft)">Mauritius, simplified outline</text>`;
 }
 </script>
 </body>
