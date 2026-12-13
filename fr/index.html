@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
+<script>document.documentElement.classList.add("js")</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Îlot Privé Maurice | Suivi de maison pour propriétaires absents</title>
@@ -32,240 +33,327 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400&family=Lora:ital,wght@0,400;1,400&family=Poppins:wght@300;400;500&display=swap">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Îlot Privé", "alternateName": ["Ilot Prive", "Îlot Privé Mauritius", "Ilot Prive Mauritius", "Îlot Privé Maurice"], "url": "https://ilotprive.com/fr/", "description": "Votre maison à l’île Maurice, suivie pendant votre absence. Visites programmées avec compte rendu photo daté, arrivées à l’aéroport, veille cyclonique et travaux suivis pour vous. Payée uniquement par le propriétaire, sans commission. Tarifs en ligne.", "image": "https://ilotprive.com/og.jpg", "logo": "https://ilotprive.com/apple-touch-icon.png", "email": "contact@ilotprive.com", "telephone": "+230 5811 2237", "priceRange": "€€", "founder": {"@type": "Person", "name": "Laura Laviolette"}, "address": {"@type": "PostalAddress", "streetAddress": "Royal Road", "addressLocality": "Plaine Magnien", "addressCountry": "MU"}, "areaServed": {"@type": "Country", "name": "Mauritius"}, "knowsLanguage": ["en", "fr", "mfe"]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Où intervenez-vous ?", "acceptedAnswer": {"@type": "Answer", "text": "Sur toute l’île. Notre base est à Plaine Magnien, à côté de l’aéroport. Nous accueillons les arrivées quelle que soit l’adresse de la maison, visitons les maisons du sud et de l’est selon votre calendrier, et celles du nord et de l’ouest un jour fixe par semaine, avec 50 € de déplacement par visite. Nos fournisseurs vérifiés se déplacent partout sur l’île."}}, {"@type": "Question", "name": "À quelle fréquence passez-vous ?", "acceptedAnswer": {"@type": "Answer", "text": "Selon votre formule : une visite ponctuelle, toutes les deux semaines ou chaque semaine. Le calendrier est écrit dans votre accord avant de commencer."}}, {"@type": "Question", "name": "Que se passe-t-il si vous constatez un problème ?", "acceptedAnswer": {"@type": "Answer", "text": "Vous recevez des photos et une courte note le jour même, avec notre proposition. Rien n’est fait sans votre accord écrit, sauf protéger les personnes et la maison en cas d’urgence, et vous êtes informé à chaque étape."}}, {"@type": "Question", "name": "Comment mes clés sont-elles gardées ?", "acceptedAnswer": {"@type": "Answer", "text": "Sur une étiquette codée sans votre adresse, dans un coffre fermé. Chaque mouvement est signé dans un registre, et chaque accès demande votre autorisation écrite."}}, {"@type": "Question", "name": "Qui paie les fournisseurs ?", "acceptedAnswer": {"@type": "Answer", "text": "Vous, directement. Nous obtenons trois devis, vous choisissez, et le fournisseur vous facture. Nous n’ajoutons jamais de marge et ne prenons aucune commission."}}, {"@type": "Question", "name": "Comment vous régler ?", "acceptedAnswer": {"@type": "Answer", "text": "Le suivi mensuel se règle d’avance ; les prestations ponctuelles sous 14 jours. Factures en euros, ou en roupies au cours du jour."}}, {"@type": "Question", "name": "Puis-je arrêter à tout moment ?", "acceptedAnswer": {"@type": "Answer", "text": "Votre accord indique le préavis avant que vous signiez. Il reste simple et équitable, et nous vous rendons vos clés contre signature."}}, {"@type": "Question", "name": "Louez-vous ou vendez-vous des biens ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Nous ne louons pas, ne vendons pas, n’encaissons ni loyer ni dépôt. Si la maison est louée par une agence, l’agence garde la location ; nous suivons la maison pour vous."}}, {"@type": "Question", "name": "Donnez-vous des conseils juridiques ou fiscaux ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Les questions juridiques, fiscales et d’immigration vont à votre avocat ou conseiller. Nous pouvons lui transmettre les documents utiles, avec votre accord."}}, {"@type": "Question", "name": "Quelles langues parlez-vous ?", "acceptedAnswer": {"@type": "Answer", "text": "Français, anglais et créole mauricien. Les comptes rendus sont écrits en français ou en anglais, selon votre choix."}}]}</script>
-<style>
-/* VOICE quiet luxury, calm and precise. IDEA the dated visit report and the brass compass of a trusted keeper. PICTURE soft Blue Bay light in full-width bands. COLOUR porcelain #FCFBF8, linen #F5F2EC, sand hairlines, charcoal type, brass and deep-brass accents, blush greige from the business card. TYPE Lora for headings, Cinzel only for the wordmark and short titles, Poppins for text. */
-:root{color-scheme:light;--bg:#FCFBF8;--panel:#F5F2EC;--line:#E6DFD2;--ink:#26221B;--soft:#554D41;--muted:#6E665A;--brass:#B08D4F;--gold:#7A5C2E;--blush:#D8CEC6;--ivory:#FCFBF8;
---foil:linear-gradient(118deg,#8C6A2F,#B8924A 18%,#D9BE7E 34%,#E8D49E 40%,#C39C52 52%,#A47F3D 64%,#CFB06E 80%,#8C6A2F)}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:80px}
-body{margin:0;background:var(--bg);color:var(--ink);font:300 16px/1.7 Poppins,Arial,sans-serif;overflow-x:clip}
-img{max-width:100%;height:auto;display:block}
-a{color:inherit}
-h1,h2{font-family:Lora,Georgia,serif;font-weight:400;letter-spacing:-.005em;margin:0;text-wrap:balance;color:var(--ink)}
-h1 em,h2 em{color:var(--gold)}
-h2{font-size:clamp(28px,3.4vw,42px);line-height:1.18}
-h3{font:400 18px/1.35 Cinzel,'Times New Roman',serif;letter-spacing:.05em;margin:0}
-p{margin:0}
-.skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:12px;z-index:50;background:var(--ink);color:var(--ivory);padding:8px 14px}
-.kick{display:block;font:500 11px/1.4 Poppins,Arial,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
-.wrap{max-width:1200px;margin:0 auto}
-.band{padding-block:clamp(56px,8vw,108px);padding-inline:max(5vw,16px)}
-.alt{background:var(--panel)}
-.lede{font-size:17px;color:var(--soft);max-width:62ch;margin-top:16px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 24px;border-radius:2px;font:500 13px Poppins,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;cursor:pointer;border:0;transition:background .25s,color .25s}
-.btn.dark{background:var(--ink);color:var(--ivory)}.btn.dark:hover{background:#4A4033}
-.btn.line{border:1px solid var(--brass);color:var(--ink);background:transparent}.btn.line:hover{background:var(--panel)}
-a:focus-visible,.btn:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 
-.nav{position:sticky;top:0;z-index:20;background:rgba(252,251,248,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:10px max(5vw,16px)}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
-.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
-.logo svg{width:36px;height:36px;flex:none}
-.logo b{font:400 19px/1 Cinzel,serif;letter-spacing:.12em;display:block;background:var(--foil);-webkit-background-clip:text;background-clip:text;color:transparent}
-.logo small{display:block;font:500 9px Poppins,Arial,sans-serif;letter-spacing:.42em;color:var(--ink);margin-top:5px}
-.links{display:flex;gap:24px;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
-.links a{text-decoration:none;color:var(--soft)}.links a:hover{color:var(--gold)}
-.tools{display:flex;align-items:center;gap:14px}
-.lang{font:500 12px Poppins,Arial,sans-serif;letter-spacing:.1em;color:var(--soft);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:2px}
-.navwa{min-height:38px;padding:0 16px;font-size:12px}
-.hero .wrap{padding:clamp(52px,7vw,104px) 0 clamp(44px,6vw,84px);text-align:center;display:flex;flex-direction:column;align-items:center}
-.seal{width:clamp(64px,7vw,84px);height:clamp(64px,7vw,84px);margin-bottom:26px}
-.hero .kick{margin-bottom:22px}
-.hero h1{font-size:clamp(36px,5.6vw,80px);line-height:1.06;max-width:none;letter-spacing:-.015em}
-.hero h1 em{display:block}
-.rule{width:56px;height:1px;background:var(--brass);margin:30px auto 26px}
-.hero .sub{font-size:clamp(16px,1.4vw,18px);color:var(--soft);max-width:52ch}
-.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
-.hero .ctas{justify-content:center}
-.trust{list-style:none;padding:0;margin:28px 0 0;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 22px;font-size:13px;color:var(--muted)}
-.trust li:before{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--brass);margin-right:8px;vertical-align:middle}
-.rise{animation:rise 1s cubic-bezier(.2,.7,.2,1) both}.rise.d1{animation-delay:.12s}.rise.d2{animation-delay:.24s}.rise.d3{animation-delay:.36s}
-@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
-.needle{transform-origin:200px 200px;animation:settle 2.6s cubic-bezier(.2,.8,.2,1) .3s both}
-@keyframes settle{0%{transform:rotate(-32deg)}60%{transform:rotate(7deg)}100%{transform:rotate(0)}}
-.stage{margin:0;background-color:var(--blush);background-image:repeating-linear-gradient(0deg,rgba(255,255,255,.04) 0 1px,transparent 1px 3px),repeating-linear-gradient(90deg,rgba(90,70,60,.025) 0 1px,transparent 1px 4px);padding:clamp(28px,4vw,56px) max(3vw,12px) 0;overflow:hidden}
-.stage svg{display:block;width:100%;max-width:1180px;height:auto;margin:0 auto}
-.stage figcaption{max-width:1180px;margin:0 auto;padding:10px 0 16px;font-size:12px;color:#5F564C;text-align:right}
-.promise .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
-.promise .wrap>div{border-left:1px solid var(--brass);padding-left:22px}
-.promise b{display:block;font:400 21px/1.3 Lora,Georgia,serif}
-.promise p{color:var(--soft);margin-top:8px;font-size:15px}
-.svc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:48px}
-.svc article{border-top:1px solid var(--line);padding-top:24px;display:flex;flex-direction:column}
-.svc svg{width:42px;height:42px;margin-bottom:16px}
-.when{font:500 11px/1.5 Poppins,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-top:8px}
-.pts{list-style:none;padding:0;margin:18px 0 0;flex:1;display:grid;gap:9px;align-content:start}
-.pts li{position:relative;padding-left:20px;font-size:14.5px;line-height:1.55;color:var(--soft)}
-.pts li:before{content:"";position:absolute;left:2px;top:.62em;width:6px;height:6px;background:var(--brass);transform:rotate(45deg)}
-.svc article{padding-bottom:4px}
-.from{padding-top:16px;border-top:1px solid var(--line)}
-.from{margin-top:18px;font-size:14px;color:var(--muted)}
-.from b{font:400 22px Lora,Georgia,serif;color:var(--ink);margin:0 4px}
-.more{margin-top:10px;font-size:13px;color:var(--gold);text-decoration:none;border-bottom:1px solid var(--line);align-self:flex-start}
-.more:hover{border-color:var(--gold)}
-.vgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:clamp(32px,5vw,80px);align-items:start;margin-top:44px}
-.route{list-style:none;padding:0;margin:0;display:grid;gap:0;position:relative}
-.route li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:18px;padding-bottom:22px;position:relative}
-.route li:not(:last-child):before{content:"";position:absolute;left:21px;top:44px;bottom:0;width:1px;background:var(--brass)}
-.dot{width:44px;height:44px;border-radius:50%;background:var(--bg);border:1px solid var(--brass);display:grid;place-items:center;font:400 17px Lora,Georgia,serif;color:var(--gold)}
-.route b{display:block;font:400 19px Lora,Georgia,serif;padding-top:8px}
-.route span{color:var(--soft);font-size:15px}
-.sheet{background:#fff;padding:12px;border:1px solid var(--line);box-shadow:0 24px 50px -30px rgba(38,34,27,.35)}
-.cap{font-size:13px;color:var(--muted);margin-top:12px}
-.cmp{width:100%;border-collapse:collapse;margin-top:36px;font-size:15px}
-.cmp th,.cmp td{text-align:left;padding:16px 14px;border-bottom:1px solid var(--line);vertical-align:top}
-.cmp thead th{font:500 11px Poppins,Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
-.cmp thead th:last-child{color:var(--gold)}
-.cmp tbody th{font:400 17px Lora,Georgia,serif;width:24%}
-.cmp td{color:var(--soft)}
-.cmp td:last-child{color:var(--ink);font-weight:400;background:rgba(216,206,198,.28)}
-.note{font-size:13px;color:var(--muted);margin-top:14px}
-.rules{list-style:none;padding:0;margin:34px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 40px}
-.rules li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:14px}
-.rules svg{width:28px;height:28px;margin-top:2px}
-.rules b{font-weight:500;display:block}
-.rules span{color:var(--soft);font-size:15px}
-.pgroup{margin-top:40px}
-.pgroup h3{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;padding-bottom:12px;border-bottom:1px solid var(--brass)}
-.pgroup h3 small{font:500 11px Poppins,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
-.ptable{width:100%;border-collapse:collapse;font-size:15px}
-.ptable td{padding:14px 12px 14px 0;border-bottom:1px solid var(--line);vertical-align:top}
-.ptable td:first-child{font-weight:500;width:24%}
-.ptable td:nth-child(2){color:var(--soft)}
-.ptable td:last-child{text-align:right;white-space:nowrap;font:400 18px Lora,Georgia,serif;padding-right:0;width:18%}
-.terms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 40px;margin-top:40px;background:var(--bg);padding:28px;border:1px solid var(--line)}
-.terms b{font-weight:500;display:block}
-.terms span{color:var(--soft);font-size:15px}
-.owners{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:40px}
-.owners article{background:var(--bg);padding:30px;border-top:1px solid var(--brass)}
-.owners p{color:var(--soft);margin-top:12px;font-size:15px}
-.owners h3{font:400 21px/1.3 Lora,Georgia,serif;letter-spacing:0}
-.founder{background:var(--blush)}
-.founder .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,90px);align-items:center}
-.founder blockquote{margin:0;font:italic 400 clamp(24px,2.8vw,34px)/1.35 Lora,Georgia,serif}
-.founder p{color:#3E372D;margin-top:16px}
-.founder .sig{margin-top:24px;font:500 11px Poppins,Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#4A4339}
-.areas{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,90px);align-items:center}
-.map{aspect-ratio:1/1;max-width:400px;justify-self:center;width:100%}.map svg{width:100%;height:100%}
-.alist{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:16px}
-.alist li{border-top:1px solid var(--line);padding-top:14px}
-.alist b{font:400 19px Lora,Georgia,serif;display:block}
-.alist span{color:var(--soft);font-size:15px}
-.faq{margin-top:36px;border-top:1px solid var(--line)}
-.faq details{border-bottom:1px solid var(--line)}
-.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;padding:20px 0;font:400 19px/1.4 Lora,Georgia,serif}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary:after{content:"+";font:300 24px/1 Poppins,Arial,sans-serif;color:var(--gold);flex:none}
-.faq details[open] summary:after{content:"–"}
-.faq p{color:var(--soft);padding:0 0 22px;max-width:70ch}
-.cgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(32px,5vw,72px);align-items:start}
-.ways{display:grid;gap:12px;margin-top:28px}
-.ways div{border-top:1px solid var(--line);padding-top:12px}
-.ways small{display:block;font:500 11px Poppins,Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
-.ways a{font:400 21px Lora,Georgia,serif;text-decoration:none;overflow-wrap:anywhere}.ways a:hover{color:var(--gold)}
-form{background:var(--bg);border:1px solid var(--line);padding:clamp(20px,3vw,32px);display:grid;gap:16px}
-label{display:grid;gap:6px;font-size:14px;font-weight:400}
-input,select,textarea{font:300 16px Poppins,Arial,sans-serif;color:var(--ink);background:#fff;border:1px solid #CFC5B3;border-radius:2px;padding:11px 12px;min-height:46px;width:100%}
-textarea{min-height:96px;resize:vertical}
-.err{color:#8A2E1F;font-size:13px;min-height:18px}
-.fbtns{display:flex;gap:10px;flex-wrap:wrap}
-.fnote{font-size:12.5px;color:var(--muted)}
-footer{background:var(--bg);color:var(--muted);font-size:13px;padding:26px max(5vw,16px);border-top:1px solid var(--line)}
-footer .wrap{display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:wrap}
-footer a{color:var(--soft)}
-@media(max-width:980px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}.links{display:none}}
-@media(max-width:860px){.vgrid,.founder .wrap,.areas,.cgrid{grid-template-columns:minmax(0,1fr)}.promise .wrap,.owners{grid-template-columns:minmax(0,1fr)}.rules,.terms{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){.svc{grid-template-columns:minmax(0,1fr)}.navwa{display:none}.ptable,.ptable tbody,.ptable tr,.ptable td{display:block;width:auto!important}.ptable tr{padding:14px 0;border-bottom:1px solid var(--line)}.ptable td{border:0;padding:2px 0;text-align:left!important}.ptable td:last-child{margin-top:6px}.cmp thead{display:none}.cmp tr{display:grid;padding:12px 0;border-bottom:1px solid var(--line)}.cmp th,.cmp td{border:0;padding:3px 0;width:auto!important}.cmp td:before{content:attr(data-l);display:block;font:500 10px Poppins,Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}.cmp td:last-child{padding:8px 10px;margin-top:4px}.hero h1 em{display:inline}.hero h1{font-size:clamp(34px,9.6vw,44px)}.stage svg{width:175%;max-width:none;margin-left:-38%}.stage{padding-top:8px}}
-</style>
+<link rel="stylesheet" href="/site.css">
 </head>
 <body>
 <a class="skip" href="#main">Aller au contenu</a>
-<nav class="nav" aria-label="Principal"><div class="wrap"><a class="logo" href="/fr/"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" fill="none" stroke="#B08D4F" stroke-width="2"/><circle cx="50" cy="50" r="40" fill="none" stroke="#B08D4F" stroke-width=".8"/><path d="M45.5 50 L54.5 50 L50 12 Z" fill="#B08D4F"/><path d="M45.5 50 L54.5 50 L50 88 Z M50 45.5 L50 54.5 L12 50 Z M50 45.5 L50 54.5 L88 50 Z" fill="none" stroke="#B08D4F" stroke-width="1.4" stroke-linejoin="round"/></svg><span><b>ÎLOT PRIVÉ</b><small>MAURITIUS</small></span></a><div class="links"><a href="#services">Services</a><a href="#visit">Une visite</a><a href="#prices">Tarifs</a><a href="#faq">Questions</a><a href="#contact">Contact</a></div><div class="tools"><a class="lang" href="/" hreflang="en" lang="en">English</a><a class="btn dark navwa" href="https://wa.me/23058112237?text=Bonjour%20Laura%2C%20je%20suis%20propri%C3%A9taire%20%C3%A0%20Maurice%20et%20je%20souhaiterais%20une%20proposition%20pour%20ma%20maison.%20Elle%20se%20trouve%20%C3%A0%20%3A%20">WhatsApp</a></div></div></nav>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="Îlot Privé, accueil">
+    <svg class="mini" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18.5" fill="none" stroke="currentColor" stroke-width="1.2"/><circle cx="20" cy="20" r="15.5" fill="none" stroke="currentColor" stroke-width=".6"/><path d="M17.6 20h4.8L20 6z" fill="currentColor"/><path d="M17.6 20h4.8L20 34zM20 17.6v4.8L6 20zM20 17.6v4.8L34 20z" fill="none" stroke="currentColor" stroke-width=".9"/></svg>
+    <span><b>Îlot Privé</b><i>Maurice</i></span>
+  </a>
+  <nav aria-label="Principal">
+    <a href="#services">Services</a><a href="#ritual">Une visite</a><a href="#prices">Tarifs</a><a href="#questions">Questions</a>
+  </nav>
+  <div class="nav-r">
+    <a class="lang" href="/" hreflang="en" lang="en">EN</a>
+    <a class="btn btn-s" href="https://wa.me/23058112237?text=Bonjour%20Laura%2C%20je%20suis%20propri%C3%A9taire%20%C3%A0%20Maurice%20et%20je%20souhaiterais%20une%20proposition%20pour%20ma%20maison.%20Elle%20se%20trouve%20%C3%A0%20%3A%20">WhatsApp</a>
+  </div>
+</header>
+
 <main id="main">
-<header class="hero band" id="top"><div class="wrap"><svg class="seal rise" id="compass" viewBox="0 0 400 400" role="img" aria-label="Îlot Privé compass"></svg><span class="kick rise d1">Suivi de maison pour propriétaires absents · Île Maurice</span><h1 class="rise d1">Votre maison à Maurice, <em>suivie pendant votre absence.</em></h1><span class="rule rise d2" aria-hidden="true"></span><p class="sub rise d2">Une seule personne sur l’île, Laura Laviolette, travaille uniquement pour vous et vous montre chaque visite par écrit.</p><div class="ctas rise d3"><a class="btn dark" href="https://wa.me/23058112237?text=Bonjour%20Laura%2C%20je%20suis%20propri%C3%A9taire%20%C3%A0%20Maurice%20et%20je%20souhaiterais%20une%20proposition%20pour%20ma%20maison.%20Elle%20se%20trouve%20%C3%A0%20%3A%20">Parler de ma maison sur WhatsApp</a><a class="btn line" href="#prices">Voir les tarifs</a></div><ul class="trust rise d3"><li>Payée uniquement par le propriétaire</li><li>Aucune commission</li><li>Entreprise enregistrée · BRN I25003267</li></ul></div></header>
-<figure class="stage" role="img" aria-label="Illustration : un compte rendu de visite Îlot Privé sur une table en lin, à côté d’une étiquette de clé en laiton, d’un sceau doré et d’un stylo"><svg viewBox="0 0 1200 600" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
-<defs>
-<filter id="sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#4A3A2E" flood-opacity=".22"/><feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#4A3A2E" flood-opacity=".12"/></filter>
-<linearGradient id="foil" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8C6A2F"/><stop offset=".3" stop-color="#C9A862"/><stop offset=".42" stop-color="#E8D49E"/><stop offset=".6" stop-color="#A47F3D"/><stop offset="1" stop-color="#7A5C2E"/></linearGradient>
-<linearGradient id="brass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E2C88C"/><stop offset=".35" stop-color="#B8924A"/><stop offset=".7" stop-color="#8C6A2F"/><stop offset="1" stop-color="#C9A862"/></linearGradient>
-<linearGradient id="pen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A332A"/><stop offset=".5" stop-color="#1E1A15"/><stop offset="1" stop-color="#2C261F"/></linearGradient>
-<linearGradient id="ph0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#BFD3CF"/><stop offset=".55" stop-color="#8FB5B0"/><stop offset="1" stop-color="#C9BBA6"/></linearGradient>
-<linearGradient id="ph1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#D9CFC2"/><stop offset="1" stop-color="#A99A86"/></linearGradient>
-<linearGradient id="ph2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A8C6CC"/><stop offset="1" stop-color="#6E9AA3"/></linearGradient>
-<linearGradient id="ph3" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E6DDD0"/><stop offset="1" stop-color="#BBA992"/></linearGradient>
-</defs>
-<g transform="translate(150 360) rotate(-8)" filter="url(#sh)">
-<rect x="-8" y="-6" width="250" height="14" rx="7" fill="url(#pen)"/><rect x="-30" y="-4" width="26" height="10" rx="3" fill="#1E1A15"/><path d="M242 -6 L278 1 L242 8 Z" fill="url(#brass)"/><rect x="30" y="-9" width="90" height="4" rx="2" fill="url(#brass)"/><rect x="150" y="-7" width="6" height="16" fill="url(#brass)"/>
-</g>
-<g transform="translate(390 26) rotate(-3)" filter="url(#sh)">
-<rect width="386" height="546" fill="#FCFBF8"/>
-<rect x="12" y="12" width="362" height="522" fill="none" stroke="#E6DFD2"/>
-<g transform="translate(34 40)"><circle cx="16" cy="16" r="15" fill="none" stroke="url(#foil)" stroke-width="1.6"/><circle cx="16" cy="16" r="12" fill="none" stroke="url(#foil)" stroke-width=".7"/><path d="M14 16 L18 16 L16 4Z" fill="url(#foil)"/><path d="M14 16 L18 16 L16 28Z M16 14 L16 18 L4 16Z M16 14 L16 18 L28 16Z" fill="none" stroke="url(#foil)" stroke-width=".9" stroke-linejoin="round"/></g>
-<text x="76" y="53" font-family="Cinzel,serif" font-size="15" letter-spacing="2.4" fill="url(#foil)">ÎLOT PRIVÉ</text>
-<text x="76" y="68" font-family="Poppins,Arial" font-size="7.5" font-weight="500" letter-spacing="3" fill="#3E372D">MAURITIUS</text>
-<rect x="268" y="40" width="84" height="20" fill="none" stroke="#B08D4F" stroke-width=".8"/><text x="310" y="54" text-anchor="middle" font-family="Poppins,Arial" font-size="8" font-weight="500" letter-spacing="1.6" fill="#7A5C2E">ILLUSTRATION</text>
-<text x="34" y="118" font-family="Poppins,Arial" font-size="9" font-weight="500" letter-spacing="2.4" fill="#7A5C2E">COMPTE RENDU DE VISITE</text>
-<text x="34" y="152" font-family="Lora,Georgia,serif" font-size="28" fill="#26221B">Villa, Blue Bay</text>
-<text x="34" y="178" font-family="Lora,Georgia,serif" font-style="italic" font-size="14" fill="#6E665A">Visite n° 7 · mardi 10 h 42</text>
-<line x1="34" y1="204" x2="352" y2="204" stroke="#B08D4F" stroke-width=".8"/>
-<rect x="34" y="218" width="318" height="1" fill="none"/>
-<text x="34" y="262" font-family="Poppins,Arial" font-size="13" fill="#3E372D">Portail, murs et jardin</text><text x="352" y="262" text-anchor="end" font-family="Poppins,Arial" font-size="12.5" font-weight="500" fill="#3E372D">En ordre</text><line x1="34" y1="274" x2="352" y2="274" stroke="#E6DFD2"/><text x="34" y="296" font-family="Poppins,Arial" font-size="13" fill="#3E372D">Piscine</text><text x="352" y="296" text-anchor="end" font-family="Poppins,Arial" font-size="12.5" font-weight="500" fill="#3E372D">En ordre</text><line x1="34" y1="308" x2="352" y2="308" stroke="#E6DFD2"/><text x="34" y="330" font-family="Poppins,Arial" font-size="13" fill="#3E372D">Portes et fenêtres</text><text x="352" y="330" text-anchor="end" font-family="Poppins,Arial" font-size="12.5" font-weight="500" fill="#3E372D">En ordre</text><line x1="34" y1="342" x2="352" y2="342" stroke="#E6DFD2"/><text x="34" y="364" font-family="Poppins,Arial" font-size="13" fill="#3E372D">Intérieur</text><text x="352" y="364" text-anchor="end" font-family="Poppins,Arial" font-size="12.5" font-weight="500" fill="#7A5C2E">À surveiller</text><line x1="34" y1="376" x2="352" y2="376" stroke="#E6DFD2"/><text x="34" y="398" font-family="Poppins,Arial" font-size="13" fill="#3E372D">Eau et électricité</text><text x="352" y="398" text-anchor="end" font-family="Poppins,Arial" font-size="12.5" font-weight="500" fill="#3E372D">En ordre</text><line x1="34" y1="410" x2="352" y2="410" stroke="#E6DFD2"/>
-<text x="34" y="430" font-family="Poppins,Arial" font-size="9" font-weight="500" letter-spacing="1.8" fill="#6E665A">PHOTOS DATÉES</text>
-<rect x="34" y="440" width="72" height="54" fill="url(#ph0)"/><rect x="116" y="440" width="72" height="54" fill="url(#ph1)"/><rect x="198" y="440" width="72" height="54" fill="url(#ph2)"/><rect x="280" y="440" width="72" height="54" fill="url(#ph3)"/>
-<text x="34" y="522" dy="0" font-family="Lora,Georgia,serif" font-style="italic" font-size="12.5" fill="#6E665A">Envoyé au propriétaire à 11 h 05</text>
-</g>
-<g transform="translate(880 120) rotate(14)" filter="url(#sh)">
-<circle cx="70" cy="-34" r="30" fill="none" stroke="url(#brass)" stroke-width="5"/>
-<path d="M30 0 H110 A14 14 0 0 1 124 14 V150 A60 60 0 0 1 16 150 V14 A14 14 0 0 1 30 0 Z" fill="url(#brass)"/>
-<circle cx="70" cy="20" r="9" fill="#D8CEC6" stroke="#8C6A2F" stroke-width="1.5"/>
-<text x="70" y="104" text-anchor="middle" font-family="Cinzel,serif" font-size="30" letter-spacing="2" fill="#5A4422" opacity=".85">K·07</text>
-<text x="70" y="134" text-anchor="middle" font-family="Poppins,Arial" font-size="9" letter-spacing="2.4" fill="#5A4422" opacity=".7">ÎLOT PRIVÉ</text>
-</g>
-<g transform="translate(905 395)" filter="url(#sh)">
-<circle r="74" fill="#F3EEE3"/>
-<circle r="66" fill="none" stroke="url(#foil)" stroke-width="2"/><circle r="61" fill="none" stroke="url(#foil)" stroke-width=".8"/>
-<g transform="translate(-17 -46)"><circle cx="17" cy="17" r="16" fill="none" stroke="url(#foil)" stroke-width="1.4"/><path d="M15 17 L19 17 L17 4Z" fill="url(#foil)"/><path d="M15 17 L19 17 L17 30Z M17 15 L17 19 L4 17Z M17 15 L17 19 L30 17Z" fill="none" stroke="url(#foil)" stroke-width=".9" stroke-linejoin="round"/></g>
-<text y="12" text-anchor="middle" font-family="Cinzel,serif" font-size="15" letter-spacing="1.8" fill="url(#foil)">ÎLOT PRIVÉ</text>
-<text y="28" text-anchor="middle" font-family="Poppins,Arial" font-size="6.5" font-weight="500" letter-spacing="2.6" fill="url(#foil)">MAURITIUS</text>
-</g>
-</svg><figcaption>Illustration</figcaption></figure>
-<section class="band promise alt" aria-label="Notre promesse"><div class="wrap"><div><b>Uniquement pour le propriétaire</b><p>Indépendante des agences et des fournisseurs. Votre intérêt est le seul que nous servons.</p></div><div><b>Payée uniquement par vous</b><p>Aucune commission de personne. Les fournisseurs vous facturent directement, sans rien ajouter.</p></div><div><b>Chaque visite par écrit</b><p>La même liste de contrôle à chaque fois, des photos datées, et un compte rendu lisible où que vous soyez.</p></div></div></section>
-<section class="band" id="services"><div class="wrap"><span class="kick">Les services</span><h2>Quatre services, une personne de confiance.</h2><p class="lede">Chaque formule est écrite pour une maison et un propriétaire, après un court échange, et confirmée par écrit avant de commencer.</p><div class="svc"><article><svg viewBox="0 0 48 48" fill="none" stroke="#B08D4F" stroke-width="1.6" aria-hidden="true"><path d="M6 30h36M12 30l6-12h14l6 12"/><path d="M24 6v8M20 10l4-4 4 4"/><path d="M8 38h32"/></svg><h3>Arrivée</h3><p class="when">L’arrivée et les 30 premiers jours</p><ul class="pts"><li>Maison prête la veille : ménage vérifié, eau, électricité et climatisation en service</li><li>Produits essentiels en place, au prix coûtant avec reçus</li><li>Accueil à l’aéroport, bagages jusqu’au véhicule d’un chauffeur agréé</li><li>Eau, électricité et internet ouverts sur votre autorisation écrite</li><li>Repères de la première semaine sur l’île</li><li>Bilan écrit au 30e jour</li></ul><p class="from">dès<b>280 €</b>le jour d’arrivée</p><a class="more" href="https://wa.me/23058112237?text=Bonjour%20Laura%2C%20je%20souhaiterais%20en%20savoir%20plus%20sur%20%C2%AB%20Arriv%C3%A9e%20%C2%BB%20pour%20ma%20maison%20%C3%A0%20%3A%20">En savoir plus Arrivée</a></article><article><svg viewBox="0 0 48 48" fill="none" stroke="#B08D4F" stroke-width="1.6" aria-hidden="true"><rect x="10" y="6" width="28" height="36" rx="2"/><path d="M16 16h16M16 23h16M16 30h10"/><path d="M28 34l3 3 6-7"/></svg><h3>Visites attestées</h3><p class="when">Pendant votre absence</p><ul class="pts"><li>Visites à date fixe, toutes les deux semaines ou chaque semaine</li><li>La même liste de contrôle, pièce par pièce, à chaque fois</li><li>Clés sous registre signé, sur étiquettes codées sans votre adresse</li><li>Un compte rendu photo daté après chaque visite</li><li>Travaux des artisans vérifiés avant et après</li><li>Veille cyclonique incluse avec le suivi hebdomadaire</li></ul><p class="from">dès<b>220 €</b>par mois</p><a class="more" href="https://wa.me/23058112237?text=Bonjour%20Laura%2C%20je%20souhaiterais%20en%20savoir%20plus%20sur%20%C2%AB%20Visites%20attest%C3%A9es%20%C2%BB%20pour%20ma%20maison%20%C3%A0%20%3A%20">En savoir plus Visites attestées</a></article><article><svg viewBox="0 0 48 48" fill="none" stroke="#B08D4F" stroke-width="1.6" aria-hidden="true"><path d="M24 8a16 16 0 1 0 16 16"/><path d="M24 16a8 8 0 1 0 8 8"/><circle cx="24" cy="24" r="2" fill="#B08D4F"/><path d="M34 6l6 6"/></svg><h3>Veille cyclonique</h3><p class="when">Du 1er novembre au 15 mai</p><ul class="pts"><li>Contrôle avant la saison, avec une liste écrite des points à sécuriser</li><li>Maison sécurisée selon vos instructions par un prestataire vérifié</li><li>Inspection après la levée de l’alerte, avec compte rendu photo</li><li>Photos, liste détaillée des dégâts et devis pour votre assureur</li></ul><p class="from">dès<b>140 €</b>le contrôle avant saison</p><a class="more" href="https://wa.me/23058112237?text=Bonjour%20Laura%2C%20je%20souhaiterais%20en%20savoir%20plus%20sur%20%C2%AB%20Veille%20cyclonique%20%C2%BB%20pour%20ma%20maison%20%C3%A0%20%3A%20">En savoir plus Veille cyclonique</a></article><article><svg viewBox="0 0 48 48" fill="none" stroke="#B08D4F" stroke-width="1.6" aria-hidden="true"><path d="M10 40V18l14-10 14 10v22"/><path d="M19 40V28h10v12"/><path d="M6 40h36"/></svg><h3>Bureau du propriétaire</h3><p class="when">Travaux et démarches</p><ul class="pts"><li>Trois devis avant tout chantier</li><li>Travaux suivis étape par étape, en photos</li><li>Eau, électricité et démarches locales sur votre accord écrit</li><li>Rendez-vous, livraisons réceptionnées à domicile, réservations</li><li>Les fournisseurs vous facturent directement, sans rien ajouter</li></ul><p class="from">dès<b>60 €</b>de l’heure</p><a class="more" href="https://wa.me/23058112237?text=Bonjour%20Laura%2C%20je%20souhaiterais%20en%20savoir%20plus%20sur%20%C2%AB%20Bureau%20du%20propri%C3%A9taire%20%C2%BB%20pour%20ma%20maison%20%C3%A0%20%3A%20">En savoir plus Bureau du propriétaire</a></article></div></div></section>
-<section class="band alt" id="visit"><div class="wrap"><span class="kick">Une visite</span><h2>Ce que vous recevez après chaque visite.</h2><p class="lede">Rien n’est laissé à la mémoire. Chaque étape est consignée, pour que vous voyiez votre maison comme si vous y étiez.</p><div class="vgrid"><ol class="route"><li><span class="dot">1</span><div><b>Clé sortie</b><span>Signée dans le registre, avec l’heure et le motif.</span></div></li><li><span class="dot">2</span><div><b>Liste de contrôle</b><span>Pièce par pièce, la même liste que la fois précédente.</span></div></li><li><span class="dot">3</span><div><b>Photos</b><span>Datées, prises sous les mêmes angles, pour que tout changement se voie.</span></div></li><li><span class="dot">4</span><div><b>Compte rendu</b><span>Envoyé après la visite, avec les points à surveiller.</span></div></li><li><span class="dot">5</span><div><b>Clé rendue</b><span>Remise dans le coffre fermé et signée à nouveau.</span></div></li></ol><figure style="margin:0"><div class="sheet"><img src="/report-fr.jpg" alt="Exemple de compte rendu de visite Îlot Privé : synthèse et dix points contrôlés, pour une maison fictive" loading="lazy"></div><figcaption class="cap">Un exemple de compte rendu. La maison et le propriétaire sont fictifs, pour montrer le format.</figcaption></figure></div></div></section>
-<section class="band"><div class="wrap"><span class="kick">Pourquoi nous</span><h2>Ce qui nous distingue d’un gestionnaire classique.</h2><table class="cmp"><thead><tr><th scope="col"><span class="skip"></span></th><th scope="col">Un fonctionnement courant</th><th scope="col">Îlot Privé</th></tr></thead><tbody><tr><th scope="row">Qui rémunère le gestionnaire</th><td data-l="Un fonctionnement courant">Souvent le propriétaire, plus des commissions sur la location ou les travaux</td><td data-l="Îlot Privé">Vous seul, jamais personne d’autre</td></tr><tr><th scope="row">Factures des fournisseurs</th><td data-l="Un fonctionnement courant">Souvent refacturées avec une marge</td><td data-l="Îlot Privé">Adressées directement à vous, sans rien ajouter</td></tr><tr><th scope="row">Preuve de chaque visite</th><td data-l="Un fonctionnement courant">Un message de temps en temps</td><td data-l="Îlot Privé">Un compte rendu photo daté après chaque visite</td></tr><tr><th scope="row">Vos clés</th><td data-l="Un fonctionnement courant">Gardées dans un bureau</td><td data-l="Îlot Privé">Étiquettes codées et registre signé à chaque mouvement</td></tr><tr><th scope="row">Votre argent</th><td data-l="Un fonctionnement courant">Parfois détenu sur un compte</td><td data-l="Îlot Privé">Jamais détenu : vous payez vous-même les fournisseurs</td></tr></tbody></table><p class="note">Une comparaison générale des pratiques courantes, qui ne décrit aucune entreprise en particulier.</p></div></section>
-<section class="band alt" id="standards"><div class="wrap"><span class="kick">Nos engagements</span><h2>Des engagements vérifiables, pas des promesses.</h2><ul class="rules"><li><svg viewBox="0 0 28 28" fill="none" stroke="#B08D4F" stroke-width="1.6" aria-hidden="true"><circle cx="10" cy="14" r="6"/><path d="M16 14h10M22 14v5M26 14v3"/></svg><div><b>Clés sous registre signé</b><span>Des étiquettes codées sans votre adresse, un coffre fermé, et votre autorisation écrite pour chaque accès.</span></div></li><li><svg viewBox="0 0 28 28" fill="none" stroke="#B08D4F" stroke-width="1.6" aria-hidden="true"><path d="M5 22V9l9-5 9 5v13"/><path d="M10 14h8M10 18h8"/></svg><div><b>Fournisseurs vérifiés de cinq façons</b><span>Immatriculation de l’entreprise, deux références, un devis écrit, une assurance quand le métier l’exige, et un premier chantier test.</span></div></li><li><svg viewBox="0 0 28 28" fill="none" stroke="#B08D4F" stroke-width="1.6" aria-hidden="true"><rect x="4" y="8" width="20" height="14" rx="2"/><path d="M4 13h20"/></svg><div><b>Votre argent reste le vôtre</b><span>Nous ne détenons jamais l’argent de nos clients. Les fournisseurs vous facturent directement.</span></div></li><li><svg viewBox="0 0 28 28" fill="none" stroke="#B08D4F" stroke-width="1.6" aria-hidden="true"><rect x="7" y="12" width="14" height="11" rx="2"/><path d="M10 12V9a4 4 0 0 1 8 0v3"/></svg><div><b>Discrétion</b><span>Enregistrée auprès du Data Protection Office. Vos informations ne sont partagées qu’avec votre accord.</span></div></li><li><svg viewBox="0 0 28 28" fill="none" stroke="#B08D4F" stroke-width="1.6" aria-hidden="true"><path d="M6 6h16v16H6z"/><path d="M10 14l3 3 5-6"/></svg><div><b>Un accord écrit</b><span>Signé avant de commencer, avec chaque service, le calendrier et les tarifs.</span></div></li></ul></div></section>
-<section class="band" id="prices"><div class="wrap"><span class="kick">Tarifs</span><h2>Des tarifs clairs, confirmés par écrit avant de commencer.</h2><p class="lede">Tarifs par maison, en euros, valables jusqu’au 30 avril 2027. Chaque formule est confirmée par écrit après un court échange.</p><div class="pgroup"><h3>Arrivée <small>Les premiers jours</small></h3><table class="ptable"><caption class="skip">Arrivée</caption><thead class="skip"><tr><th>Prestation</th><th>Ce qui est inclus</th><th>Tarif</th></tr></thead><tbody><tr><td>Accueil à l’aéroport</td><td>Accueil à l’arrivée ou au départ, bagages jusqu’au véhicule d’un chauffeur agréé, premier briefing. Jusqu’à 60 minutes de retard de vol incluses.</td><td>90 €</td></tr><tr><td>Maison prête</td><td>La veille : ménage vérifié ; eau, électricité et climatisation en service ; produits essentiels en place, au prix coûtant avec reçus.</td><td>160 €</td></tr><tr><td>Jour d’arrivée</td><td>Accueil à l’aéroport et maison prête, avec visite de la maison à l’arrivée.</td><td>280 €</td></tr><tr><td>Les 30 premiers jours</td><td>Jour d’arrivée, eau, électricité et internet ouverts sur autorisation écrite, repères de la première semaine, bilan écrit au 30e jour.</td><td>dès 950 €</td></tr></tbody></table></div><div class="pgroup"><h3>Pendant votre absence <small>Visites attestées</small></h3><table class="ptable"><caption class="skip">Pendant votre absence</caption><thead class="skip"><tr><th>Prestation</th><th>Ce qui est inclus</th><th>Tarif</th></tr></thead><tbody><tr><td>Visite ponctuelle</td><td>Jusqu’à une heure sur place, la même liste de contrôle à chaque visite, compte rendu photo daté.</td><td>95 €</td></tr><tr><td>Suivi bimensuel</td><td>Deux visites par mois, clés sous registre signé, travaux des artisans vérifiés avant et après.</td><td>dès 220 € / mois</td></tr><tr><td>Suivi hebdomadaire</td><td>Quatre visites par mois, veille cyclonique incluse du 1er novembre au 15 mai.</td><td>dès 390 € / mois</td></tr></tbody></table></div><div class="pgroup"><h3>Quand la maison est louée <small>Après la mise en location par votre agence</small></h3><table class="ptable"><caption class="skip">Quand la maison est louée</caption><thead class="skip"><tr><th>Prestation</th><th>Ce qui est inclus</th><th>Tarif</th></tr></thead><tbody><tr><td>État des lieux en photos</td><td>Le jour de l’entrée et le jour de la sortie du locataire : la maison pièce par pièce, photos datées, envoyées à vous.</td><td>60 € / heure</td></tr><tr><td>Visite d’inspection</td><td>Sur rendez-vous avec le locataire : la même liste de contrôle, compte rendu photo daté.</td><td>95 €</td></tr><tr><td>Entre deux séjours</td><td>Location courte durée : ménage et linge par un prestataire vérifié, facturé à vous ; maison contrôlée avant l’arrivée suivante, compte rendu photo.</td><td>95 € / passage</td></tr><tr><td>Réparations en cours de bail</td><td>La demande transmise, trois devis, votre accord écrit, photos avant et après l’intervention.</td><td>60 € / heure</td></tr></tbody></table></div><div class="pgroup"><h3>Veille cyclonique <small>Maisons sans suivi hebdomadaire</small></h3><table class="ptable"><caption class="skip">Veille cyclonique</caption><thead class="skip"><tr><th>Prestation</th><th>Ce qui est inclus</th><th>Tarif</th></tr></thead><tbody><tr><td>Contrôle avant la saison</td><td>Liste écrite des points à sécuriser, validée avec vous.</td><td>140 €</td></tr><tr><td>Passage cyclone</td><td>Maison sécurisée sur vos instructions par un prestataire vérifié ; inspection après la levée de l’alerte, compte rendu photo.</td><td>180 € / cyclone</td></tr><tr><td>Dossier assureur</td><td>Photos, liste détaillée des dégâts et devis, prêts à être transmis par vous à votre assureur.</td><td>180 €</td></tr></tbody></table></div><div class="pgroup"><h3>Bureau du propriétaire <small>Travaux et demandes</small></h3><table class="ptable"><caption class="skip">Bureau du propriétaire</caption><thead class="skip"><tr><th>Prestation</th><th>Ce qui est inclus</th><th>Tarif</th></tr></thead><tbody><tr><td>Travaux et démarches</td><td>Trois devis avant tout chantier, travaux suivis étape par étape en photos, eau, électricité et démarches locales sur accord écrit.</td><td>60 € / heure</td></tr><tr><td>Demandes sur l’île</td><td>Rendez-vous, livraisons réceptionnées à domicile, réservations. Devis écrit au préalable.</td><td>60 € / heure</td></tr></tbody></table></div><div class="terms"><div><b>Aucune commission</b><span>Jamais versée ni reçue. Les fournisseurs vous facturent directement, sans majoration.</span></div><div><b>Déplacements</b><span>Accueil à l’aéroport quelle que soit l’adresse de la maison. Nord et ouest : visites regroupées un jour fixe par semaine, 50 € de déplacement par visite.</span></div><div><b>Arrivées tardives</b><span>Arrivées entre 22 h et 6 h : 30 € de plus.</span></div><div><b>Paiement</b><span>Suivi mensuel payable d’avance ; prestations ponctuelles réglées sous 14 jours. Factures en euros ou en roupies au cours du jour.</span></div></div><div class="ctas"><a class="btn dark" href="https://wa.me/23058112237?text=Bonjour%20Laura%2C%20je%20suis%20propri%C3%A9taire%20%C3%A0%20Maurice%20et%20je%20souhaiterais%20une%20proposition%20pour%20ma%20maison.%20Elle%20se%20trouve%20%C3%A0%20%3A%20">Parler de ma maison sur WhatsApp</a></div></div></section>
-<section class="band alt"><div class="wrap"><span class="kick">Pour qui</span><h2>Pour les propriétaires qui ne peuvent pas toujours être là.</h2><div class="owners"><article><h3>Vous venez d’acheter</h3><p>Vous rentrez chez vous après la signature. La maison est suivie dès la première semaine, et vous la voyez après chaque visite.</p></article><article><h3>Votre famille arrive</h3><p>La maison est prête à l’atterrissage, quelqu’un vous attend à l’aéroport, et le premier mois se passe sans accroc.</p></article><article><h3>Vous vivez ici une partie de l’année</h3><p>Entre vos séjours, la maison est contrôlée, les travaux sont suivis, et rien n’attend votre retour.</p></article></div></div></section>
-<section class="band founder"><div class="wrap"><blockquote>“Vous ne devriez jamais avoir à croire quelqu’un sur parole. C’est pourquoi chaque visite est écrite.”</blockquote><div><p>Îlot Privé a été fondée par Laura Laviolette. Des années à accueillir des voyageurs internationaux, puis à piloter des processus précis pour une entreprise internationale, ont forgé une conviction : un propriétaire absent a besoin de preuves, pas d’être rassuré.</p><p>Nous prenons un petit nombre de maisons à la fois, et chacune est suivie personnellement par la fondatrice. Nous parlons français, anglais et créole mauricien.</p><p class="sig">Laura Laviolette · Fondatrice · Plaine Magnien</p></div></div></section>
-<section class="band" id="areas"><div class="wrap areas"><div><span class="kick">Où nous intervenons</span><h2>Toute l’île, depuis notre base à côté de l’aéroport.</h2><ul class="alist"><li><b>Chaque arrivée</b><span>Accueil à l’aéroport, quelle que soit l’adresse de votre maison.</span></li><li><b>Sud et est</b><span>Visites régulières selon votre calendrier, près de notre base à Plaine Magnien.</span></li><li><b>Nord, ouest et centre</b><span>Visites regroupées un jour fixe par semaine, et des fournisseurs vérifiés qui se déplacent partout sur l’île.</span></li></ul></div><div class="map"><svg id="map" viewBox="0 0 400 400" role="img" aria-label="Carte de l’île Maurice : Îlot Privé intervient sur toute l’île"></svg></div></div></section>
-<section class="band alt" id="faq"><div class="wrap"><span class="kick">Questions</span><h2>Ce que les propriétaires demandent avant d’écrire.</h2><div class="faq"><details><summary>Où intervenez-vous ?</summary><p>Sur toute l’île. Notre base est à Plaine Magnien, à côté de l’aéroport. Nous accueillons les arrivées quelle que soit l’adresse de la maison, visitons les maisons du sud et de l’est selon votre calendrier, et celles du nord et de l’ouest un jour fixe par semaine, avec 50 € de déplacement par visite. Nos fournisseurs vérifiés se déplacent partout sur l’île.</p></details><details><summary>À quelle fréquence passez-vous ?</summary><p>Selon votre formule : une visite ponctuelle, toutes les deux semaines ou chaque semaine. Le calendrier est écrit dans votre accord avant de commencer.</p></details><details><summary>Que se passe-t-il si vous constatez un problème ?</summary><p>Vous recevez des photos et une courte note le jour même, avec notre proposition. Rien n’est fait sans votre accord écrit, sauf protéger les personnes et la maison en cas d’urgence, et vous êtes informé à chaque étape.</p></details><details><summary>Comment mes clés sont-elles gardées ?</summary><p>Sur une étiquette codée sans votre adresse, dans un coffre fermé. Chaque mouvement est signé dans un registre, et chaque accès demande votre autorisation écrite.</p></details><details><summary>Qui paie les fournisseurs ?</summary><p>Vous, directement. Nous obtenons trois devis, vous choisissez, et le fournisseur vous facture. Nous n’ajoutons jamais de marge et ne prenons aucune commission.</p></details><details><summary>Comment vous régler ?</summary><p>Le suivi mensuel se règle d’avance ; les prestations ponctuelles sous 14 jours. Factures en euros, ou en roupies au cours du jour.</p></details><details><summary>Puis-je arrêter à tout moment ?</summary><p>Votre accord indique le préavis avant que vous signiez. Il reste simple et équitable, et nous vous rendons vos clés contre signature.</p></details><details><summary>Louez-vous ou vendez-vous des biens ?</summary><p>Non. Nous ne louons pas, ne vendons pas, n’encaissons ni loyer ni dépôt. Si la maison est louée par une agence, l’agence garde la location ; nous suivons la maison pour vous.</p></details><details><summary>Donnez-vous des conseils juridiques ou fiscaux ?</summary><p>Non. Les questions juridiques, fiscales et d’immigration vont à votre avocat ou conseiller. Nous pouvons lui transmettre les documents utiles, avec votre accord.</p></details><details><summary>Quelles langues parlez-vous ?</summary><p>Français, anglais et créole mauricien. Les comptes rendus sont écrits en français ou en anglais, selon votre choix.</p></details></div></div></section>
-<section class="band" id="contact"><div class="wrap cgrid"><div><span class="kick">Contact</span><h2>Parlons de votre maison.</h2><p class="lede">Dites-nous où se trouve la maison et à quelle fréquence vous êtes absent. Nous répondons avec une proposition écrite pour cette maison. Votre message arrive directement à Laura.</p><div class="ways"><div><small>WhatsApp</small><a href="https://wa.me/23058112237?text=Bonjour%20Laura%2C%20je%20suis%20propri%C3%A9taire%20%C3%A0%20Maurice%20et%20je%20souhaiterais%20une%20proposition%20pour%20ma%20maison.%20Elle%20se%20trouve%20%C3%A0%20%3A%20">+230 5811 2237</a></div><div><small>E-mail</small><a href="mailto:contact@ilotprive.com">contact@ilotprive.com</a></div></div></div><form id="cf" novalidate><label>Votre nom<input id="f-name" name="name" autocomplete="name"></label><label>Où se trouve la maison ?<input id="f-where" name="where" placeholder="Par exemple : Blue Bay, Tamarin, Grand Baie" aria-describedby="f-err"></label><label>De quoi avez-vous besoin ?<select id="f-svc"><option>Une proposition pour ma maison</option><option>Arrivée</option><option>Visites attestées</option><option>Veille cyclonique</option><option>Bureau du propriétaire (travaux)</option></select></label><label>Autre chose ? (facultatif)<textarea id="f-msg"></textarea></label><p class="err" id="f-err" role="alert"></p><div class="fbtns"><button class="btn dark" type="submit" data-via="wa">Envoyer sur WhatsApp</button><button class="btn line" type="submit" data-via="mail">Envoyer par e-mail</button></div><p class="fnote">Rien n’est enregistré sur ce site : votre message s’ouvre dans WhatsApp ou dans votre messagerie.</p></form></div></section>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hero-copy">
+    <span class="kick reveal">Représentation privée des propriétaires absents · Île Maurice</span>
+    <h1 class="reveal">Votre maison à Maurice,<br><em>tenue comme si vous n’étiez jamais parti.</em></h1>
+    <p class="lead reveal">Une seule personne sur l’île travaille uniquement pour vous. Chaque visite est écrite, photographiée et datée : vous n’avez jamais à croire quelqu’un sur parole.</p>
+    <div class="ctas reveal">
+      <a class="btn" href="https://wa.me/23058112237?text=Bonjour%20Laura%2C%20je%20suis%20propri%C3%A9taire%20%C3%A0%20Maurice%20et%20je%20souhaiterais%20une%20proposition%20pour%20ma%20maison.%20Elle%20se%20trouve%20%C3%A0%20%3A%20">Parler de ma maison à Laura</a>
+      <a class="btn btn-ghost" href="#ritual">Voir une visite</a>
+    </div>
+    <ul class="trust reveal">
+      <li>Payée uniquement par le propriétaire</li><li>Aucune commission</li><li>Entreprise enregistrée · BRN I25003267</li>
+    </ul>
+  </div>
+
+  <div class="hero-art" aria-hidden="true">
+    <div class="halo"></div>
+    <div class="swing" id="swing">
+      <svg class="keyset" viewBox="-10 0 420 620">
+        <defs>
+          <linearGradient id="brass" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#8C6A2F"/><stop offset=".18" stop-color="#C9A660"/><stop offset=".34" stop-color="#EBD7A0"/><stop offset=".42" stop-color="#F6E8C2"/><stop offset=".52" stop-color="#C49F57"/><stop offset=".7" stop-color="#9C7836"/><stop offset=".86" stop-color="#D2B371"/><stop offset="1" stop-color="#7E5E28"/>
+          </linearGradient>
+          <linearGradient id="brassD" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#6E5221"/><stop offset=".5" stop-color="#A9853F"/><stop offset="1" stop-color="#5E451A"/>
+          </linearGradient>
+          <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#F3E3B6"/><stop offset="1" stop-color="#7A5A25"/>
+          </linearGradient>
+          <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+          </linearGradient>
+          <clipPath id="tagclip"><rect x="70" y="200" width="220" height="330" rx="110"/></clipPath>
+          <filter id="emboss"><feGaussianBlur in="SourceAlpha" stdDeviation=".6"/><feOffset dx=".8" dy="1"/><feComposite in2="SourceAlpha" operator="arithmetic" k2="-1" k3="1"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 .95  0 0 0 0 .8  0 0 0 .7 0"/><feBlend in2="SourceGraphic"/></filter>
+        </defs>
+        <!-- ring -->
+        <circle cx="180" cy="70" r="52" fill="none" stroke="url(#brassD)" stroke-width="11"/>
+        <circle cx="180" cy="70" r="52" fill="none" stroke="url(#brass)" stroke-width="7"/>
+        <!-- key behind -->
+        <g transform="rotate(-24 232 128)">
+          <g fill="url(#brassD)">
+            <circle cx="232" cy="128" r="34"/>
+            <rect x="226" y="150" width="12" height="250" rx="5"/>
+            <path d="M238 330h30v16h-12v12h14v16h-32z"/>
+          </g>
+          <g fill="url(#brass)">
+            <circle cx="232" cy="128" r="30"/>
+            <rect x="228" y="152" width="8" height="246" rx="4"/>
+            <path d="M236 332h28v12h-12v12h14v12h-30z"/>
+          </g>
+          <circle cx="232" cy="128" r="14" fill="#FCFBF8"/>
+          <circle cx="232" cy="128" r="14" fill="none" stroke="#7E5E28" stroke-width="2"/>
+        </g>
+        <!-- link -->
+        <rect x="170" y="112" width="20" height="96" rx="10" fill="none" stroke="url(#brassD)" stroke-width="7"/>
+        <rect x="170" y="112" width="20" height="96" rx="10" fill="none" stroke="url(#brass)" stroke-width="4"/>
+        <!-- tag -->
+        <rect x="66" y="198" width="228" height="338" rx="114" fill="url(#brassD)"/>
+        <rect x="70" y="200" width="220" height="330" rx="110" fill="url(#brass)"/>
+        <rect x="84" y="214" width="192" height="302" rx="96" fill="none" stroke="#7E5E28" stroke-opacity=".55" stroke-width="1.4"/>
+        <rect x="90" y="220" width="180" height="290" rx="90" fill="none" stroke="#F6E8C2" stroke-opacity=".5" stroke-width=".8"/>
+        <circle cx="180" cy="238" r="10" fill="#FCFBF8" stroke="#7E5E28" stroke-width="2"/>
+        <g filter="url(#emboss)" fill="none" stroke="#6E5221" stroke-width="1.6">
+          <circle cx="180" cy="340" r="50"/>
+          <circle cx="180" cy="340" r="43" stroke-width=".8"/>
+          <path d="M173 340h14l-7-40z" fill="#6E5221"/>
+          <path d="M173 340h14l-7 40zM180 333v14l-40-7zM180 333v14l40-7z"/>
+        </g>
+        <g filter="url(#emboss)" fill="#5E451A" text-anchor="middle">
+          <text x="180" y="428" font-family="Cinzel,serif" font-size="21" letter-spacing="3">ÎLOT PRIVÉ</text>
+          <text x="180" y="450" font-family="Poppins,sans-serif" font-size="9.5" letter-spacing="5">MAURITIUS</text>
+          <text x="180" y="487" font-family="Cinzel,serif" font-size="13" letter-spacing="4">K · 07</text>
+        </g>
+        <g clip-path="url(#tagclip)"><rect class="sheen" x="-120" y="180" width="90" height="380" fill="url(#sheen)" transform="skewX(-18)"/></g>
+      </svg>
+    </div>
+    <div class="shadow"></div>
+  </div>
+</section>
+
+<!-- MANIFESTO -->
+<section class="manifesto">
+  <p class="reveal">Un propriétaire absent n’a pas besoin d’être rassuré.<br><em>Il a besoin de preuves.</em></p>
+  <div class="pillars">
+    <div class="reveal"><span class="num">I</span><h3>Uniquement pour vous</h3><p>Indépendante des agences et des fournisseurs. Votre intérêt est le seul que nous servons.</p></div>
+    <div class="reveal"><span class="num">II</span><h3>Payée uniquement par vous</h3><p>Aucune commission de personne. Les fournisseurs vous facturent directement, sans rien ajouter.</p></div>
+    <div class="reveal"><span class="num">III</span><h3>Chaque visite par écrit</h3><p>La même liste de contrôle, des photos datées et un compte rendu lisible où que vous soyez.</p></div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="head reveal"><span class="kick">Les services</span><h2>Quatre services.<br><em>Une personne de confiance.</em></h2><p>Chaque formule est écrite pour une maison et un propriétaire, après un court échange, et confirmée par écrit avant de commencer.</p></div>
+  <div class="cards">
+    <article class="card reveal">
+      <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 32h36M10 32l18-12 8 2-10 10M22 26l-6-8 4-1 10 6" /></svg>
+      <span class="tagline">L’arrivée et les 30 premiers jours</span><h3>Arrivée</h3>
+      <ul><li>Maison prête la veille : ménage vérifié, eau, électricité et climatisation en service</li><li>Accueil à l’aéroport, bagages jusqu’au véhicule d’un chauffeur agréé</li><li>Eau, électricité et internet ouverts sur votre autorisation écrite</li><li>Repères de la première semaine, bilan écrit au 30e jour</li></ul>
+      <div class="price"><small>dès</small> 280 € <small>le jour d’arrivée</small></div>
+      <a class="more" href="https://wa.me/23058112237?text=Bonjour%20Laura%2C%20je%20souhaiterais%20en%20savoir%20plus%20sur%20%C2%AB%20Arriv%C3%A9e%20%C2%BB%20pour%20ma%20maison%20%C3%A0%20%3A%20">En savoir plus →</a>
+    </article>
+    <article class="card reveal">
+      <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><rect x="9" y="7" width="30" height="36" rx="2"/><path d="M15 16h18M15 22h18M15 28h10M28 33l3 3 6-7"/></svg>
+      <span class="tagline">Pendant votre absence</span><h3>Visites attestées</h3>
+      <ul><li>Visites à date fixe, toutes les deux semaines ou chaque semaine</li><li>La même liste de contrôle, pièce par pièce, à chaque fois</li><li>Clés sous registre signé, sur étiquettes codées sans votre adresse</li><li>Un compte rendu photo daté après chaque visite</li></ul>
+      <div class="price"><small>dès</small> 220 € <small>par mois</small></div>
+      <a class="more" href="https://wa.me/23058112237?text=Bonjour%20Laura%2C%20je%20souhaiterais%20en%20savoir%20plus%20sur%20%C2%AB%20Visites%20attest%C3%A9es%20%C2%BB%20pour%20ma%20maison%20%C3%A0%20%3A%20">En savoir plus →</a>
+    </article>
+    <article class="card reveal">
+      <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 24m-4 0a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M24 8c-9 0-15 6-15 13 0 4 3 6 6 6M24 40c9 0 15-6 15-13 0-4-3-6-6-6M8 24c0 9 6 15 13 15 4 0 6-3 6-6M40 24c0-9-6-15-13-15-4 0-6 3-6 6"/></svg>
+      <span class="tagline">Du 1er novembre au 15 mai</span><h3>Veille cyclonique</h3>
+      <ul><li>Contrôle avant la saison, avec une liste écrite des points à sécuriser</li><li>Maison sécurisée selon vos instructions par un prestataire vérifié</li><li>Inspection après la levée de l’alerte, avec compte rendu photo</li><li>Photos, liste détaillée des dégâts et devis pour votre assureur</li></ul>
+      <div class="price"><small>dès</small> 140 € <small>le contrôle avant saison</small></div>
+      <a class="more" href="https://wa.me/23058112237?text=Bonjour%20Laura%2C%20je%20souhaiterais%20en%20savoir%20plus%20sur%20%C2%AB%20Veille%20cyclonique%20%C2%BB%20pour%20ma%20maison%20%C3%A0%20%3A%20">En savoir plus →</a>
+    </article>
+    <article class="card reveal">
+      <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 38h36M10 38V22h28v16M14 22v-6h20v6M20 16v-5h8v5M18 30h12"/></svg>
+      <span class="tagline">Travaux et démarches</span><h3>Bureau du propriétaire</h3>
+      <ul><li>Trois devis avant tout chantier</li><li>Travaux suivis étape par étape, en photos</li><li>Eau, électricité et démarches locales sur votre accord écrit</li><li>Les fournisseurs vous facturent directement, sans rien ajouter</li></ul>
+      <div class="price"><small>dès</small> 60 € <small>de l’heure</small></div>
+      <a class="more" href="https://wa.me/23058112237?text=Bonjour%20Laura%2C%20je%20souhaiterais%20en%20savoir%20plus%20sur%20%C2%AB%20Bureau%20du%20propri%C3%A9taire%20%C2%BB%20pour%20ma%20maison%20%C3%A0%20%3A%20">En savoir plus →</a>
+    </article>
+  </div>
+</section>
+
+<!-- RITUAL -->
+<section class="ritual" id="ritual">
+  <div class="head reveal"><span class="kick">Une visite</span><h2>Le rituel d’une visite.<br><em>Rien n’est laissé à la mémoire.</em></h2></div>
+  <div class="track">
+    <div class="rail"><span class="rail-fill" id="railfill"></span></div>
+    <ol>
+      <li class="reveal"><span class="dot">1</span><h3>Clé sortie</h3><p>Signée dans le registre, avec l’heure et le motif.</p></li>
+      <li class="reveal"><span class="dot">2</span><h3>Liste de contrôle</h3><p>Pièce par pièce, la même liste que la fois précédente.</p></li>
+      <li class="reveal"><span class="dot">3</span><h3>Photos</h3><p>Datées, prises sous les mêmes angles, pour que tout changement se voie.</p></li>
+      <li class="reveal"><span class="dot">4</span><h3>Compte rendu</h3><p>Envoyé après la visite, avec les points à surveiller.</p></li>
+      <li class="reveal"><span class="dot">5</span><h3>Clé rendue</h3><p>Remise dans le coffre fermé et signée à nouveau.</p></li>
+    </ol>
+  </div>
+  <figure class="report reveal">
+    <div class="paper"><img src="/report-fr.jpg" alt="Un exemple de compte rendu de visite Îlot Privé" loading="lazy" width="1200" height="1600"></div>
+    <figcaption>Un exemple de compte rendu. La maison et le propriétaire sont fictifs, pour montrer le format.</figcaption>
+  </figure>
+</section>
+
+<!-- DIFFERENCE -->
+<section class="diff">
+  <div class="head reveal"><span class="kick">Pourquoi nous</span><h2>Pas un gestionnaire.<br><em>Votre représentante.</em></h2></div>
+  <div class="table reveal" role="table" aria-label="Comparaison">
+    <div class="row th" role="row"><span role="columnheader"></span><span role="columnheader">Un fonctionnement courant</span><span role="columnheader">Îlot Privé</span></div>
+    <div class="row" role="row"><span role="rowheader">Qui rémunère</span><span role="cell">Souvent le propriétaire, plus des commissions sur la location ou les travaux</span><span role="cell">Vous seul, jamais personne d’autre</span></div>
+    <div class="row" role="row"><span role="rowheader">Factures</span><span role="cell">Souvent refacturées avec une marge</span><span role="cell">Adressées directement à vous, sans rien ajouter</span></div>
+    <div class="row" role="row"><span role="rowheader">Preuve de visite</span><span role="cell">Un message de temps en temps</span><span role="cell">Un compte rendu photo daté après chaque visite</span></div>
+    <div class="row" role="row"><span role="rowheader">Vos clés</span><span role="cell">Gardées dans un bureau</span><span role="cell">Étiquettes codées et registre signé à chaque mouvement</span></div>
+    <div class="row" role="row"><span role="rowheader">Votre argent</span><span role="cell">Parfois détenu sur un compte</span><span role="cell">Jamais détenu : vous payez vous-même les fournisseurs</span></div>
+  </div>
+  <p class="note">Une comparaison générale des pratiques courantes, qui ne décrit aucune entreprise en particulier.</p>
+</section>
+
+<!-- STANDARDS -->
+<section class="standards">
+  <div class="head reveal"><span class="kick">Nos engagements</span><h2>Des engagements vérifiables,<br><em>pas des promesses.</em></h2></div>
+  <div class="std">
+    <div class="reveal"><span>01</span><h3>Clés sous registre signé</h3><p>Des étiquettes codées sans votre adresse, un coffre fermé, et votre autorisation écrite pour chaque accès.</p></div>
+    <div class="reveal"><span>02</span><h3>Fournisseurs vérifiés cinq fois</h3><p>Immatriculation, deux références, un devis écrit, une assurance quand le métier l’exige, et un chantier test.</p></div>
+    <div class="reveal"><span>03</span><h3>Votre argent reste le vôtre</h3><p>Nous ne détenons jamais l’argent de nos clients. Les fournisseurs vous facturent directement.</p></div>
+    <div class="reveal"><span>04</span><h3>Discrétion</h3><p>Enregistrée auprès du Data Protection Office. Vos informations ne sont partagées qu’avec votre accord.</p></div>
+    <div class="reveal"><span>05</span><h3>Un accord écrit</h3><p>Signé avant de commencer, avec chaque service, le calendrier et les tarifs.</p></div>
+  </div>
+</section>
+
+<!-- PRICES -->
+<section class="prices" id="prices">
+  <div class="head reveal"><span class="kick">Tarifs</span><h2>Des tarifs clairs,<br><em>confirmés par écrit.</em></h2><p>Tarifs par maison, en euros, valables jusqu’au 30 avril 2027. Chaque formule est confirmée par écrit après un court échange.</p></div>
+  <div class="tabs reveal" role="tablist" aria-label="Grilles tarifaires">
+    <button role="tab" aria-selected="true" aria-controls="p1" id="t1">Arrivée</button>
+    <button role="tab" aria-selected="false" aria-controls="p2" id="t2" tabindex="-1">Visites attestées</button>
+    <button role="tab" aria-selected="false" aria-controls="p3" id="t3" tabindex="-1">Maison louée</button>
+    <button role="tab" aria-selected="false" aria-controls="p4" id="t4" tabindex="-1">Veille cyclonique</button>
+    <button role="tab" aria-selected="false" aria-controls="p5" id="t5" tabindex="-1">Bureau du propriétaire</button>
+  </div>
+  <div class="panels reveal">
+    <div class="panel" role="tabpanel" id="p1" aria-labelledby="t1">
+      <div class="li"><div><h4>Accueil à l’aéroport</h4><p>Accueil à l’arrivée ou au départ, bagages jusqu’au véhicule d’un chauffeur agréé, premier briefing. Jusqu’à 60 minutes de retard de vol incluses.</p></div><b>90 €</b></div>
+      <div class="li"><div><h4>Maison prête</h4><p>La veille : ménage vérifié ; eau, électricité et climatisation en service ; produits essentiels en place, au prix coûtant avec reçus.</p></div><b>160 €</b></div>
+      <div class="li"><div><h4>Jour d’arrivée</h4><p>Accueil à l’aéroport et maison prête, avec visite de la maison à l’arrivée.</p></div><b>280 €</b></div>
+      <div class="li"><div><h4>Les 30 premiers jours</h4><p>Jour d’arrivée, eau, électricité et internet ouverts sur autorisation écrite, repères de la première semaine, bilan écrit au 30e jour.</p></div><b>dès 950 €</b></div>
+    </div>
+    <div class="panel" role="tabpanel" id="p2" aria-labelledby="t2" hidden>
+      <div class="li"><div><h4>Visite ponctuelle</h4><p>Jusqu’à une heure sur place, la même liste de contrôle à chaque visite, compte rendu photo daté.</p></div><b>95 €</b></div>
+      <div class="li"><div><h4>Suivi bimensuel</h4><p>Deux visites par mois, clés sous registre signé, travaux des artisans vérifiés avant et après.</p></div><b>dès 220 € / mois</b></div>
+      <div class="li"><div><h4>Suivi hebdomadaire</h4><p>Quatre visites par mois, veille cyclonique incluse du 1er novembre au 15 mai.</p></div><b>dès 390 € / mois</b></div>
+    </div>
+    <div class="panel" role="tabpanel" id="p3" aria-labelledby="t3" hidden>
+      <p class="sub">Après la mise en location par votre agence.</p>
+      <div class="li"><div><h4>État des lieux en photos</h4><p>Le jour de l’entrée et le jour de la sortie du locataire : la maison pièce par pièce, photos datées, envoyées à vous.</p></div><b>60 € / heure</b></div>
+      <div class="li"><div><h4>Visite d’inspection</h4><p>Sur rendez-vous avec le locataire : la même liste de contrôle, compte rendu photo daté.</p></div><b>95 €</b></div>
+      <div class="li"><div><h4>Entre deux séjours</h4><p>Location courte durée : ménage et linge par un prestataire vérifié, facturé à vous ; maison contrôlée avant l’arrivée suivante, compte rendu photo.</p></div><b>95 € / passage</b></div>
+      <div class="li"><div><h4>Réparations en cours de bail</h4><p>La demande transmise, trois devis, votre accord écrit, photos avant et après l’intervention.</p></div><b>60 € / heure</b></div>
+    </div>
+    <div class="panel" role="tabpanel" id="p4" aria-labelledby="t4" hidden>
+      <p class="sub">Maisons sans suivi hebdomadaire.</p>
+      <div class="li"><div><h4>Contrôle avant la saison</h4><p>Liste écrite des points à sécuriser, validée avec vous.</p></div><b>140 €</b></div>
+      <div class="li"><div><h4>Passage cyclone</h4><p>Maison sécurisée sur vos instructions par un prestataire vérifié ; inspection après la levée de l’alerte, compte rendu photo.</p></div><b>180 € / cyclone</b></div>
+      <div class="li"><div><h4>Dossier assureur</h4><p>Photos, liste détaillée des dégâts et devis, prêts à être transmis par vous à votre assureur.</p></div><b>180 €</b></div>
+    </div>
+    <div class="panel" role="tabpanel" id="p5" aria-labelledby="t5" hidden>
+      <div class="li"><div><h4>Travaux et démarches</h4><p>Trois devis avant tout chantier, travaux suivis étape par étape en photos, eau, électricité et démarches locales sur accord écrit.</p></div><b>60 € / heure</b></div>
+      <div class="li"><div><h4>Demandes sur l’île</h4><p>Rendez-vous, livraisons réceptionnées à domicile, réservations. Devis écrit au préalable.</p></div><b>60 € / heure</b></div>
+    </div>
+  </div>
+  <div class="terms reveal">
+    <p><b>Aucune commission.</b> Jamais versée ni reçue. Les fournisseurs vous facturent directement, sans majoration.</p>
+    <p><b>Déplacements.</b> Accueil à l’aéroport quelle que soit l’adresse de la maison. Nord et ouest : visites regroupées un jour fixe par semaine, 50 € de déplacement par visite.</p>
+    <p><b>Arrivées tardives.</b> Arrivées entre 22 h et 6 h : 30 € de plus.</p>
+    <p><b>Paiement.</b> Suivi mensuel payable d’avance ; prestations ponctuelles réglées sous 14 jours. Factures en euros ou en roupies au cours du jour.</p>
+  </div>
+</section>
+
+<!-- FOR WHOM -->
+<section class="whom">
+  <div class="head reveal"><span class="kick">Pour qui</span><h2>Pour les propriétaires<br><em>qui ne peuvent pas toujours être là.</em></h2></div>
+  <div class="moments">
+    <div class="reveal"><span class="kick">Vous venez d’acheter</span><p>Vous rentrez chez vous après la signature. La maison est suivie dès la première semaine, et vous la voyez après chaque visite.</p></div>
+    <div class="reveal"><span class="kick">Votre famille arrive</span><p>La maison est prête à l’atterrissage, quelqu’un vous attend à l’aéroport, et le premier mois se passe sans accroc.</p></div>
+    <div class="reveal"><span class="kick">Vous vivez ici une partie de l’année</span><p>Entre vos séjours, la maison est contrôlée, les travaux sont suivis, et rien n’attend votre retour.</p></div>
+  </div>
+</section>
+
+<!-- FOUNDER -->
+<section class="founder">
+  <blockquote class="reveal">« Vous ne devriez jamais avoir à croire quelqu’un sur parole. C’est pourquoi chaque visite est écrite. »</blockquote>
+  <div class="bio reveal">
+    <p>Îlot Privé a été fondée par Laura Laviolette. Des années à accueillir des voyageurs internationaux, puis à piloter des processus précis pour une entreprise internationale, ont forgé une conviction : un propriétaire absent a besoin de preuves, pas d’être rassuré.</p>
+    <p>Nous prenons un petit nombre de maisons à la fois, et chacune est suivie personnellement par la fondatrice. Nous parlons français, anglais et créole mauricien.</p>
+    <span class="sig">Laura Laviolette · Fondatrice</span>
+  </div>
+</section>
+
+<!-- WHERE -->
+<section class="where">
+  <div class="head reveal"><span class="kick">Où nous intervenons</span><h2>Toute l’île,<br><em>depuis notre base à côté de l’aéroport.</em></h2></div>
+  <div class="where-grid">
+    <svg id="map" class="map reveal" viewBox="0 0 400 400" role="img" aria-label="Carte de Maurice avec notre base dans le sud-est"></svg>
+    <div class="zones">
+      <div class="reveal"><h3>Chaque arrivée</h3><p>Accueil à l’aéroport, quelle que soit l’adresse de votre maison.</p></div>
+      <div class="reveal"><h3>Sud et est</h3><p>Visites régulières selon votre calendrier, près de notre base.</p></div>
+      <div class="reveal"><h3>Nord, ouest et centre</h3><p>Visites regroupées un jour fixe par semaine, et des fournisseurs vérifiés qui se déplacent partout sur l’île.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="questions">
+  <div class="head reveal"><span class="kick">Questions</span><h2>Ce que les propriétaires<br><em>demandent avant d’écrire.</em></h2></div>
+  <div class="qa reveal">
+    <details><summary>Où intervenez-vous ?</summary><p>Sur toute l’île. Notre base est à côté de l’aéroport. Nous accueillons les arrivées quelle que soit l’adresse de la maison, visitons les maisons du sud et de l’est selon votre calendrier, et celles du nord et de l’ouest un jour fixe par semaine, avec 50 € de déplacement par visite. Nos fournisseurs vérifiés se déplacent partout sur l’île.</p></details>
+    <details><summary>À quelle fréquence passez-vous ?</summary><p>Selon votre formule : une visite ponctuelle, toutes les deux semaines ou chaque semaine. Le calendrier est écrit dans votre accord avant de commencer.</p></details>
+    <details><summary>Que se passe-t-il si vous constatez un problème ?</summary><p>Vous recevez des photos et une courte note, avec notre proposition. Rien n’est fait sans votre accord écrit, sauf protéger les personnes et la maison en cas d’urgence, et vous êtes informé à chaque étape.</p></details>
+    <details><summary>Comment mes clés sont-elles gardées ?</summary><p>Sur une étiquette codée sans votre adresse, dans un coffre fermé. Chaque mouvement est signé dans un registre, et chaque accès demande votre autorisation écrite.</p></details>
+    <details><summary>Qui paie les fournisseurs ?</summary><p>Vous, directement. Nous obtenons trois devis, vous choisissez, et le fournisseur vous facture. Nous n’ajoutons jamais de marge et ne prenons aucune commission.</p></details>
+    <details><summary>Comment vous régler ?</summary><p>Le suivi mensuel se règle d’avance ; les prestations ponctuelles sous 14 jours. Factures en euros, ou en roupies au cours du jour.</p></details>
+    <details><summary>Puis-je arrêter à tout moment ?</summary><p>Votre accord indique le préavis avant que vous signiez. Il reste simple et équitable, et nous vous rendons vos clés contre signature.</p></details>
+    <details><summary>Louez-vous ou vendez-vous des biens ?</summary><p>Non. Nous ne louons pas, ne vendons pas, n’encaissons ni loyer ni dépôt. Si la maison est louée par une agence, l’agence garde la location ; nous suivons la maison pour vous.</p></details>
+    <details><summary>Donnez-vous des conseils juridiques ou fiscaux ?</summary><p>Non. Les questions juridiques, fiscales et d’immigration vont à votre avocat ou conseiller. Nous pouvons lui transmettre les documents utiles, avec votre accord.</p></details>
+    <details><summary>Quelles langues parlez-vous ?</summary><p>Français, anglais et créole mauricien. Les comptes rendus sont écrits en français ou en anglais, selon votre choix.</p></details>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="contact-in">
+    <div class="reveal">
+      <span class="kick">Contact</span>
+      <h2>Parlons<br><em>de votre maison.</em></h2>
+      <p>Dites-nous où se trouve la maison et à quelle fréquence vous êtes absent. Nous répondons avec une proposition écrite pour cette maison. Votre message arrive directement à Laura.</p>
+      <p class="lines"><a href="https://wa.me/23058112237">WhatsApp +230 5811 2237</a><a href="mailto:contact@ilotprive.com">contact@ilotprive.com</a></p>
+    </div>
+    <form id="cf" class="reveal" novalidate>
+      <label>Votre nom<input id="f-name" autocomplete="name"></label>
+      <label>Où se trouve la maison ?<input id="f-where" required></label>
+      <label>De quoi avez-vous besoin ?
+        <select id="f-svc"><option>Une proposition pour ma maison</option><option>Arrivée</option><option>Visites attestées</option><option>Veille cyclonique</option><option>Bureau du propriétaire (travaux)</option></select>
+      </label>
+      <label>Autre chose ? <small>(facultatif)</small><textarea id="f-msg" rows="3"></textarea></label>
+      <p id="f-err" class="err" role="alert"></p>
+      <div class="fbtns"><button class="btn" data-via="wa" type="submit">Envoyer sur WhatsApp</button><button class="btn btn-ghost" data-via="mail" type="submit">Envoyer par e-mail</button></div>
+      <p class="fine">Rien n’est enregistré sur ce site : votre message s’ouvre dans WhatsApp ou dans votre messagerie.</p>
+    </form>
+  </div>
+</section>
 </main>
-<footer><div class="wrap"><span>© 2026 Îlot Privé · BRN I25003267 · Royal Road, Plaine Magnien, île Maurice · <a href="/fr/confidentialite.html">Confidentialité</a> · <a href="/" lang="en">English</a></span><span>Îlot Privé ne vend ni ne loue de biens, et ne donne aucun conseil fiscal, juridique ou d’immigration.</span></div></footer>
-<script>
-{
-const C={"f_err": "Indiquez d’abord où se trouve la maison.", "f_intro": "Bonjour Laura,", "f_l_name": "Nom", "f_l_where": "Maison", "f_l_svc": "Besoin", "f_l_msg": "Message", "mail_subject": "Ma maison à l’île Maurice", "map_base": "Notre base", "map_names": ["Nord", "Ouest", "Est", "Sud"]};
-const c=document.getElementById('compass');
-const ticks=Array.from({length:72},(_,k)=>{const a=k*5*Math.PI/180,l=k%6===0?14:6,r1=176,r2=r1-l;return `<line x1="${(200+r1*Math.sin(a)).toFixed(1)}" y1="${(200-r1*Math.cos(a)).toFixed(1)}" x2="${(200+r2*Math.sin(a)).toFixed(1)}" y2="${(200-r2*Math.cos(a)).toFixed(1)}" stroke="#B08D4F" stroke-width="${k%6===0?1.6:.9}"/>`}).join('');
-c.innerHTML=`<defs><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E2C88C"/><stop offset=".5" stop-color="#B8924A"/><stop offset="1" stop-color="#8C6A2F"/></linearGradient></defs><circle cx="200" cy="200" r="190" fill="none" stroke="#B08D4F" stroke-width="3"/><circle cx="200" cy="200" r="178" fill="none" stroke="#B08D4F" stroke-width="1.2"/>${ticks}<g class="needle"><path d="M184 200 L216 200 L200 52Z" fill="url(#gold)"/><g fill="none" stroke="#B08D4F" stroke-width="3" stroke-linejoin="round"><path d="M184 200 L216 200 L200 348Z"/><path d="M200 184 L200 216 L52 200Z"/><path d="M200 184 L200 216 L348 200Z"/></g><circle cx="200" cy="200" r="8" fill="#FCFBF8" stroke="#B08D4F" stroke-width="2.4"/></g>`;
-const m=document.getElementById('map');
-const N=C.map_names;
-m.innerHTML=`<path d="M150 40 L210 30 L270 70 L310 130 L330 200 L320 270 L290 330 L230 370 L170 360 L120 320 L90 250 L80 180 L100 110Z" fill="#B08D4F" fill-opacity=".12" stroke="#B08D4F" stroke-width="1.5"/>`+
-[[200,80,N[0]],[115,215,N[1]],[290,170,N[2]],[205,330,N[3]]].map(([x,y,t])=>`<text x="${x}" y="${y}" text-anchor="middle" font-family="Poppins,Arial" font-size="14" fill="#554D41">${t}</text>`).join('')+
-`<circle cx="292" cy="292" r="16" fill="#B08D4F" fill-opacity=".2"/><circle cx="292" cy="292" r="7" fill="#8A6A35"/><text x="292" y="324" text-anchor="middle" font-family="Poppins,Arial" font-size="13" font-weight="500" fill="#26221B">${C.map_base}</text>`;
-const f=document.getElementById('cf'),err=document.getElementById('f-err'),where=document.getElementById('f-where');
-let via='wa';
-f.querySelectorAll('button[data-via]').forEach(b=>b.addEventListener('click',()=>{via=b.dataset.via}));
-where.addEventListener('input',()=>{err.textContent=''});
-f.addEventListener('submit',ev=>{ev.preventDefault();
- const w=where.value.trim();if(!w){err.textContent=C.f_err;where.focus();return}
- const n=document.getElementById('f-name').value.trim(),s=document.getElementById('f-svc').value,msg=document.getElementById('f-msg').value.trim();
- const lines=[C.f_intro,'',(n?C.f_l_name+': '+n:''),C.f_l_where+': '+w,C.f_l_svc+': '+s,(msg?C.f_l_msg+': '+msg:'')].filter((x,i)=>x!==''||i===1);
- const text=lines.join('\n');
- const url=via==='mail'?'mailto:contact@ilotprive.com?subject='+encodeURIComponent(C.mail_subject)+'&body='+encodeURIComponent(text):'https://wa.me/23058112237?text='+encodeURIComponent(text);
- window.location.href=url;});
-}
-</script>
+
+<footer>
+  <div class="f-brand"><svg class="mini" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18.5" fill="none" stroke="currentColor" stroke-width="1.2"/><circle cx="20" cy="20" r="15.5" fill="none" stroke="currentColor" stroke-width=".6"/><path d="M17.6 20h4.8L20 6z" fill="currentColor"/><path d="M17.6 20h4.8L20 34zM20 17.6v4.8L6 20zM20 17.6v4.8L34 20z" fill="none" stroke="currentColor" stroke-width=".9"/></svg><span>Îlot Privé</span></div>
+  <p>© 2026 Îlot Privé · BRN I25003267 · Royal Road, Plaine Magnien, île Maurice · <a href="/fr/confidentialite.html">Confidentialité</a> · <a href="/" hreflang="en" lang="en">English</a></p>
+  <p class="fine">Îlot Privé ne vend ni ne loue de biens, et ne donne aucun conseil fiscal, juridique ou d’immigration.</p>
+</footer>
+<a class="wa-float" href="https://wa.me/23058112237?text=Bonjour%20Laura%2C%20je%20suis%20propri%C3%A9taire%20%C3%A0%20Maurice%20et%20je%20souhaiterais%20une%20proposition%20pour%20ma%20maison.%20Elle%20se%20trouve%20%C3%A0%20%3A%20" aria-label="Écrire à Laura sur WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.2-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.1l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.7-1.2s.2-1.1.2-1.2-.3-.2-.5-.3z" fill="currentColor"/></svg></a>
+
+<script src="/site.js"></script>
 </body>
 </html>
