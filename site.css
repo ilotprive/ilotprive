@@ -9,7 +9,7 @@ h1 em,h2 em{color:var(--gold);font-style:italic}
 h3{font:400 17px/1.35 Cinzel,'Times New Roman',serif;letter-spacing:.06em;margin:0 0 8px}
 p{margin:0}
 a{color:inherit}
-img{max-width:100%;display:block}
+img{max-width:100%;height:auto;display:block}
 .skip{position:absolute;left:-999px}.skip:focus{left:16px;top:16px;z-index:99;background:var(--ink);color:#fff;padding:8px 14px}
 .kick{display:block;font:500 11px/1.4 Poppins,Arial,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-bottom:18px}
 section{padding:clamp(80px,11vw,150px) clamp(22px,6vw,80px)}
@@ -219,3 +219,15 @@ footer p{margin-top:8px}
 .fc .btn{background:var(--foil);color:#26221B;border:0}
 .tags{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:40px}
 .tags span{font:400 13px Cinzel,serif;letter-spacing:.14em;color:#26221B;background:var(--foil);padding:14px 12px;border-radius:40px;min-width:64px;box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 8px 18px -8px rgba(0,0,0,.6)}
+
+/* gold marks */
+.mini circle,.mini path{stroke:url(#mg)}.mini path[fill="currentColor"]{fill:url(#mg)}
+/* report fit */
+.paper{display:block;position:relative;text-decoration:none;color:inherit}
+.paper .open{display:none}
+@media(max-width:860px){
+ .report{max-width:340px;margin-top:60px}
+ .paper{transform:none;max-height:420px;overflow:hidden;padding:10px}
+ .paper::after{content:"";position:absolute;left:0;right:0;bottom:0;height:90px;background:linear-gradient(rgba(255,255,255,0),#fff 70%)}
+ .paper .open{display:block;position:absolute;left:0;right:0;bottom:18px;z-index:2;font:500 11px Poppins,Arial;letter-spacing:.2em;text-transform:uppercase;color:#7A5C2E}
+}
