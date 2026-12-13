@@ -6,9 +6,12 @@ const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);wa.classL
  if(track){const r=track.getBoundingClientRect(),p=Math.min(1,Math.max(0,(innerHeight*.75-r.top)/r.height)),v=innerWidth<=860;
   fill.style.right=v?'0':(100-p*100)+'%';fill.style.bottom=v?(100-p*100)+'%':'0';}};
 addEventListener('scroll',onScroll,{passive:true});onScroll();
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -6% 0px'});
-document.querySelectorAll('.hero .reveal').forEach((el,i)=>{el.style.transitionDelay=i*120+'ms';requestAnimationFrame(()=>el.classList.add('in'))});
-document.querySelectorAll('.reveal:not(.hero .reveal)').forEach((el,i)=>{el.style.transitionDelay=(i%4)*90+'ms';io.observe(el)});
+const rv=[...document.querySelectorAll('.reveal')].filter(el=>!el.closest('.hero'));
+rv.forEach((el,i)=>{el.style.transitionDelay=(i%4)*90+'ms'});
+const check=()=>{const H=innerHeight;for(let k=rv.length-1;k>=0;k--){const r=rv[k].getBoundingClientRect();if(r.top<H*.94&&r.bottom>-40){rv[k].classList.add('in');rv.splice(k,1)}}};
+addEventListener('scroll',check,{passive:true});addEventListener('resize',check);check();
+document.documentElement.classList.add('rv');
+setTimeout(()=>rv.slice().forEach(el=>el.classList.add('in')),9000);
 /* hero tilt */
 const sw=document.getElementById('swing');
 if(sw&&matchMedia('(pointer:fine)').matches&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
