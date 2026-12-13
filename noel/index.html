@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Îlot Privé · Joyeux Noël</title>
+<meta property="og:title" content="Une carte pour vous · Îlot Privé"><meta property="og:image" content="https://ilotprive.com/noel/carte.jpg">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400&family=Lora:ital,wght@0,400;1,400&family=Poppins:wght@300;400;500&display=swap">
+<style>
+:root{--ink:#26221B;--gold:#7A5C2E;--brass:#B08D4F;--foil:linear-gradient(118deg,#8C6A2F,#B8924A 18%,#D9BE7E 34%,#E8D49E 40%,#C39C52 52%,#A47F3D 64%,#CFB06E 80%,#8C6A2F)}
+*{box-sizing:border-box}html,body{margin:0;height:100%}
+body{background:radial-gradient(900px 700px at 50% 38%,#F4ECE2,#FCFBF8 70%);color:var(--ink);font:300 16px/1.7 Poppins,Arial,sans-serif;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.flecks{position:fixed;inset:0;pointer-events:none}
+.fl{position:absolute;top:-10px;width:5px;height:5px;border-radius:50%;background:var(--foil);opacity:.8;animation:fall linear infinite}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+.stage{perspective:1400px;height:min(58vh,520px);position:relative}
+.spin{height:100%;transform-style:preserve-3d;transition:transform 2.4s cubic-bezier(.2,.7,.1,1)}
+.swing{height:100%;transform-origin:50% 8%;animation:sw 6s ease-in-out infinite}
+@keyframes sw{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+.keyset{height:100%;width:auto;filter:drop-shadow(0 26px 26px rgba(60,44,20,.25))}
+.sheen{animation:sheen 5s cubic-bezier(.2,.7,.1,1) infinite}
+@keyframes sheen{0%,50%{transform:translateX(0) skewX(-18deg)}85%,100%{transform:translateX(560px) skewX(-18deg)}}
+.ribbon{position:absolute;inset:0;pointer-events:none;transition:opacity 1s .2s,transform 1.2s cubic-bezier(.5,0,.2,1)}
+.ribbon svg{height:100%;width:auto}
+.open .ribbon{opacity:0;transform:translateY(40px) scale(.9)}
+.open .spin{transform:rotateY(360deg)}
+.hint{margin-top:22px;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.35}}
+.open .hint{display:none}
+.msg{max-width:560px;padding:0 24px;opacity:0;transform:translateY(16px);transition:opacity 1.4s 1.6s,transform 1.4s 1.6s;height:0;overflow:hidden}
+.open .msg{opacity:1;transform:none;height:auto;overflow:visible}
+.msg h1{font:400 italic clamp(34px,6vw,54px)/1.1 Lora,serif;margin:18px 0 14px;background:var(--foil);-webkit-background-clip:text;background-clip:text;color:transparent}
+.msg p{color:#4F473B;margin:0 0 12px}
+.sig{font:400 14px Cinzel,serif;letter-spacing:.14em;color:var(--gold);margin-top:18px!important}
+.foot{position:fixed;bottom:14px;left:0;right:0;font-size:11px;letter-spacing:.14em;color:#8A8172}
+.foot a{color:inherit}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="flecks" id="fl"></div>
+<div class="stage">
+  <div class="spin"><div class="swing"><svg class="keyset" viewBox="-10 0 420 620">
+        <defs>
+          <linearGradient id="brass" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#8C6A2F"/><stop offset=".18" stop-color="#C9A660"/><stop offset=".34" stop-color="#EBD7A0"/><stop offset=".42" stop-color="#F6E8C2"/><stop offset=".52" stop-color="#C49F57"/><stop offset=".7" stop-color="#9C7836"/><stop offset=".86" stop-color="#D2B371"/><stop offset="1" stop-color="#7E5E28"/>
+          </linearGradient>
+          <linearGradient id="brassD" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#6E5221"/><stop offset=".5" stop-color="#A9853F"/><stop offset="1" stop-color="#5E451A"/>
+          </linearGradient>
+          <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#F3E3B6"/><stop offset="1" stop-color="#7A5A25"/>
+          </linearGradient>
+          <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+          </linearGradient>
+          <clipPath id="tagclip"><rect x="70" y="200" width="220" height="330" rx="110"/></clipPath>
+          <filter id="emboss"><feGaussianBlur in="SourceAlpha" stdDeviation=".6"/><feOffset dx=".8" dy="1"/><feComposite in2="SourceAlpha" operator="arithmetic" k2="-1" k3="1"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 .95  0 0 0 0 .8  0 0 0 .7 0"/><feBlend in2="SourceGraphic"/></filter>
+        </defs>
+        <!-- ring -->
+        <circle cx="180" cy="70" r="52" fill="none" stroke="url(#brassD)" stroke-width="11"/>
+        <circle cx="180" cy="70" r="52" fill="none" stroke="url(#brass)" stroke-width="7"/>
+        <!-- key behind -->
+        <g transform="rotate(-24 232 128)">
+          <g fill="url(#brassD)">
+            <circle cx="232" cy="128" r="34"/>
+            <rect x="226" y="150" width="12" height="250" rx="5"/>
+            <path d="M238 330h30v16h-12v12h14v16h-32z"/>
+          </g>
+          <g fill="url(#brass)">
+            <circle cx="232" cy="128" r="30"/>
+            <rect x="228" y="152" width="8" height="246" rx="4"/>
+            <path d="M236 332h28v12h-12v12h14v12h-30z"/>
+          </g>
+          <circle cx="232" cy="128" r="14" fill="#FCFBF8"/>
+          <circle cx="232" cy="128" r="14" fill="none" stroke="#7E5E28" stroke-width="2"/>
+        </g>
+        <!-- link -->
+        <rect x="170" y="112" width="20" height="96" rx="10" fill="none" stroke="url(#brassD)" stroke-width="7"/>
+        <rect x="170" y="112" width="20" height="96" rx="10" fill="none" stroke="url(#brass)" stroke-width="4"/>
+        <!-- tag -->
+        <rect x="66" y="198" width="228" height="338" rx="114" fill="url(#brassD)"/>
+        <rect x="70" y="200" width="220" height="330" rx="110" fill="url(#brass)"/>
+        <rect x="84" y="214" width="192" height="302" rx="96" fill="none" stroke="#7E5E28" stroke-opacity=".55" stroke-width="1.4"/>
+        <rect x="90" y="220" width="180" height="290" rx="90" fill="none" stroke="#F6E8C2" stroke-opacity=".5" stroke-width=".8"/>
+        <circle cx="180" cy="238" r="10" fill="#FCFBF8" stroke="#7E5E28" stroke-width="2"/>
+        <g filter="url(#emboss)" fill="none" stroke="#6E5221" stroke-width="1.6">
+          <circle cx="180" cy="340" r="50"/>
+          <circle cx="180" cy="340" r="43" stroke-width=".8"/>
+          <path d="M173 340h14l-7-40z" fill="#6E5221"/>
+          <path d="M173 340h14l-7 40zM180 333v14l-40-7zM180 333v14l40-7z"/>
+        </g>
+        <g filter="url(#emboss)" fill="#5E451A" text-anchor="middle">
+          <text x="180" y="428" font-family="Cinzel,serif" font-size="21" letter-spacing="3">ÎLOT PRIVÉ</text>
+          <text x="180" y="450" font-family="Poppins,sans-serif" font-size="9.5" letter-spacing="5">MAURITIUS</text>
+          <text x="180" y="487" font-family="Cinzel,serif" font-size="13" letter-spacing="4">K · 07</text>
+        </g>
+        <g clip-path="url(#tagclip)"><rect class="sheen" x="-120" y="180" width="90" height="380" fill="url(#sheen)" transform="skewX(-18)"/></g>
+      </svg></div></div>
+  <div class="ribbon" aria-hidden="true"><svg viewBox="-10 0 420 620"><g fill="none" stroke-linecap="round">
+    <path d="M60 330 C140 300 220 360 300 330" stroke="#F3EEE3" stroke-width="22"/><path d="M60 330 C140 300 220 360 300 330" stroke="#E8DFD0" stroke-width="22" stroke-dasharray="2 10" opacity=".5"/>
+    <path d="M180 330 C120 250 70 270 100 320 C120 350 160 340 180 330" fill="#F6F1E8" stroke="#E2D7C4" stroke-width="2"/>
+    <path d="M180 330 C240 250 290 270 260 320 C240 350 200 340 180 330" fill="#F6F1E8" stroke="#E2D7C4" stroke-width="2"/>
+    <path d="M178 334 C160 380 140 420 120 450" stroke="#F3EEE3" stroke-width="14"/><path d="M182 334 C200 380 225 420 250 455" stroke="#F3EEE3" stroke-width="14"/>
+    <circle cx="180" cy="331" r="13" fill="#EFE7DA" stroke="#D9CCB5" stroke-width="2"/></g></svg></div>
+</div>
+<div class="hint" id="hint">Touchez pour ouvrir</div>
+<div class="msg" id="msg">
+  <h1 id="t1">Joyeux Noël, depuis l’île.</h1>
+  <p id="t2">Merci d’avoir fait confiance, cette année, à une maison qui commence.</p>
+  <p id="t3">Que vos fêtes soient douces, et vos maisons bien gardées.</p>
+  <p class="sig">Laura Laviolette · Îlot Privé</p>
+</div>
+<div class="foot"><a href="/" id="lk">ilotprive.com</a></div>
+<script>
+const en=new URLSearchParams(location.search).get('l')==='en';
+if(en){document.documentElement.lang='en';document.title='Îlot Privé · Merry Christmas';
+hint.textContent='Touch to open';t1.textContent='Merry Christmas, from the island.';
+t2.textContent='Thank you for trusting a house that is just beginning, this year.';
+t3.textContent='May your holidays be gentle, and your homes well kept.';}
+else{lk.href='/fr/';}
+const fl=document.getElementById('fl');
+for(let i=0;i<26;i++){const d=document.createElement('span');d.className='fl';d.style.left=Math.random()*100+'vw';d.style.animationDuration=(9+Math.random()*10)+'s';d.style.animationDelay=(-Math.random()*18)+'s';const z=2+Math.random()*4;d.style.width=d.style.height=z+'px';fl.appendChild(d)}
+let opened=false;
+function open(){if(opened)return;opened=true;document.body.classList.add('open');document.body.style.overflow='auto';document.body.style.cursor='default'}
+document.body.addEventListener('click',open);document.body.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' ')open()});
+if(location.hash==='#open')open();
+</script>
+</body></html>
