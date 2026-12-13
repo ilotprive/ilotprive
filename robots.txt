@@ -1,3 +1,6 @@
 User-agent: *
 Allow: /
 Sitemap: https://ilotprive.com/sitemap.xml
+Disallow: /docs/
+Disallow: /notion/
+Disallow: /noel/
